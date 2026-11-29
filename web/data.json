@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-28 19:10:55",
+  "updated_at": "2026-11-29 00:37:04",
   "stats": {
-    "total": 983,
+    "total": 986,
     "by_type": {
-      "省考": 983
+      "省考": 986
     },
     "by_province": {
-      "全国": 922,
+      "全国": 925,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,104 @@
     }
   },
   "notices": [
+    {
+      "id": 986,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/470745793985536",
+      "source_hash": "781cd02834d42e6bdb5dd189e51a878295d9e947c775cb1457476f5e5740b08c",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "金川县人力资源和社会保障局关于2026年事业单位公开选调工作人员的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为了进一步充实我县事业单位工作力量，优化干部队伍结构，根据《事业单位人事管理条例》《阿坝州事业单位工作人员流（调）动实施细则（试行）》（阿州人社发〔2023〕4号）等有关规定，经研究决定面向四川省内公开考调事业单位工作人员，现将有关事项公告如下。\n一、公开选调岗位\n本次事业单位计划公开选调综合类工作人员10名。具体岗位及条件等详见《金川县2026年事业单位公开选调工作人员岗位和条件要求一览表》（附件1，以下简称《岗位和条件要求一览表》）。\n二、公开选调对象和条件\n（一）公开选调对象\n四川省内符合公开考调条件的在职在编机关公务员、参照公务员法管理单位工作人员、事业单位管理人员和专业技术人员。（均不含工勤人员）\n（二）报考条件\n1.具有中华人民共和国国籍，拥护中华人民共和国宪法，拥护中国共产党领导和社会主义制度，维护民族团结和祖国统一，思想政治素质好，遵纪守法，品行端正，有良好的职业道德，爱岗敬业，事业心和责任感强；\n2.政治立场坚定，政治素质过硬，道德品行良好；\n3.身体健康，体检合格，具有正常履行岗位职责的身体条件；\n4.县（市）或乡（镇）机关事业单位在编在岗工作人员，并经所在单位、主",
+      "apply_start": "2026-11-30",
+      "apply_end": "2026-12-04",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-11-30",
+        "apply_end": "2026-12-04",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-11-29 00:20:41",
+      "updated_at": "2026-11-29 00:20:41",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/470745795999744.xlsx",
+        "https://hera.fbstatic.cn/470745797309440.doc",
+        "https://hera.fbstatic.cn/470745800716288.docx",
+        "https://hera.fbstatic.cn/470745803340801.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 985,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/470754579476480",
+      "source_hash": "5280b4a3694d450a63a1f092c55bba3ce45191fd71cbb907e887feb29b84201b",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年下半年庆元县机关事业单位公开选调(选聘)工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "因工作需要，经研究，决定开展2026年下半年庆元县机关事业单位公开选调（选聘）工作，现将有关事项公告如下：\n一、公开选调（选聘）计划\n本次公开选调（选聘）机关事业单位工作人员共26名。具体选调（选聘）岗位及相关要求等详见《2026年下半年庆元县机关事业单位公开选调（选聘）需求计划表》（附件1）。\n一、公开选调（选聘）范围、对象和条件\n（一）公开选调（选聘）范围和对象\n丽水市直单位及所辖县（市、区）机关、事业单位在编在岗的工作人员，选调（选聘）人员报考时应选择相应编制性质的岗位，其中公务员可报考公务员、参照管理、全额事业岗位；参照管理人员可报考参照管理、全额事业岗位；选调（选聘）后其身份自动转为所选调（选聘）岗位对应的编制性质。\n（二）公开选调（选聘）基本条件\n1.思想政治素质好，热爱工作，事业心和责任感强，公道正派，廉洁自律，吃苦耐劳，甘于奉献，历年年度考核称职（合格）以上（含试用期不确定等次），报考需经工作单位和主管部门同意；\n2.年龄、工作年限要求：年龄要求（详见附件1），其中38周岁及以下指1987年12月及以后出生，43周岁及以下指1982年12月及以后出生。机关事业单位工作人",
+      "apply_start": "2026-12-08",
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-08",
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-11-29 00:20:40",
+      "updated_at": "2026-11-29 00:20:40",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/470754581232640.pdf",
+        "https://hera.fbstatic.cn/470754584639488.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 984,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "3496d1e022778a879407c33a03917fd6995378f914eac0d5f96c7e6579844d93",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1046939人304478职位收录27162考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-11-29 00:20:39",
+      "updated_at": "2026-11-29 00:20:39",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 982,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
@@ -15611,101 +15709,6 @@
       "updated_at": "2026-09-11 10:52:18",
       "is_active": 1,
       "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 486,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468976618983425",
-      "source_hash": "8f9743f408fd89753ea89467644db36f94711067ab1d4572170aa504efa2650e",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "湖北省面向大连理工大学定向选调(选聘)2027届优秀大学毕业生公告正在报名湖北 · 选调考试时间表职位表",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步加强湖北省干部队伍优质源头建设，储备一批适应支点建设需要的高素质专业化年轻干部人才，根据有关政策规定，现将面向大连理工大学定向选调(选聘)2027届优秀大学毕业生有关事项公告如下。\n一、选调(选聘)对象\n大连理工大学2027届全日制大学本科及以上学历优秀毕业生。\n定向培养、委托培养毕业生，独立学院毕业生，毕业后申请第二学士学位的毕业生，以及通过高等学历继续教育、专升本、职业技能高考等方式取得学历的毕业生，不列入选调(选聘)范围。\n二、选调(选聘)条件\n1.具有中华人民共和国国籍，且无国(境)外永久居留权。\n2.认真学习贯彻习近平新时代中国特色社会主义思想，具有良好的政治素养和家国情怀，作风朴实，品行端正，诚实守信，服从组织安排。\n3.中共党员(含中共预备党员)，或高等教育就读期间具有学生干部经历，或获得过校级及以上表彰奖励。\n4.学习成绩优良，能于2027年1月1日至7月31日期间取得相应学历学位证书(研究生学历报考者证书取得时间可放宽至2027年12月31日，且须持有全日制本科毕业证书及学位证书)。\n5.具有一定的社会实践能力、组织协调能力、人际沟通能力、语言文字表达能力。\n",
-      "apply_start": "2027-12-31",
-      "apply_end": "2027-12-31",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2027-12-31",
-        "apply_end": "2027-12-31",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-11 10:52:17",
-      "updated_at": "2026-09-11 10:52:17",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 485,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468985116381184",
-      "source_hash": "9ec7c95c7b392758ecb428f6d141060de8b0ae4579b58e91e2d110237aff453d",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "湖北省面向山东大学定向选调（选聘）2027届优秀大学毕业生公告正在报名湖北 · 选调考试时间表职位表",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "【工作方案】请认真阅读选聘公告，并按照以下我校工作方案提交推荐材料。\n1.考生报名：请报考考生登录考务服务平台查询招录职位，进行网上报名。同时，下载打印《2027年湖北省定向选调生（选聘生）报名推荐表》，一式两份，经学院资格初审、学校推荐审核后，加盖公章。\n2.学院进行资格初审：\n（1）请考生登录山东大学学生就业创业指导中心就业平台基层公管模块填写完善信息，并上传推荐表。【具体操作见附件】\n（2）请辅导员老师前往山东大学学生就业创业指导中心就业平台基层公管模块审核学生报名信息，并导出《汇总表》，加盖学院党委章，报送至学校审核推荐。【具体操作见附件】\n3.学校进行推荐审核：\n（1）济南校区以学院为单位统一收齐纸质版《推荐表》，连同盖章后的《汇总表》，于2026年9月29日前送至中心校区就业中心统一加盖公章。\n（2）青岛、威海校区纸质版材料由各校区就业中心收齐、审核无误后，连同盖章后的《汇总表》，于2026年9月28日前寄送中心校区，统一加盖公章。\n【济南校区】中心校区17-18号楼西连廊二楼202；\n【威海校区】含光楼301办公室；\n【青岛校区】会文南楼A区一楼就业中心136办公室。\n【",
-      "apply_start": "2027-12-31",
-      "apply_end": "2027-12-31",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2027-12-31",
-        "apply_end": "2027-12-31",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-11 10:52:15",
-      "updated_at": "2026-09-11 10:52:15",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/468985117874176.pdf",
-        "https://hera.fbstatic.cn/468985119182848.pdf"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 484,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468985566747648",
-      "source_hash": "706f2d12cc900af40af11f615f31f9d0b725622115f520e0215509171447a922",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年吉林东丰经济开发区公开选调事业单位工作人员公告即将报名吉林 · 选调职位表",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步加强吉林东丰经济开发区工作人员队伍建设，优化队伍结构，经县委、县政府同意，吉林东丰经济开发区决定在东丰县事业编制在编在岗人员中公开选调工作人员，现将选调具体事宜公告如下：\n一、选调计划\n计划使用开发区现有事业编制空编公开选调事业编制人员4名，全部为管理岗位，分别从事经济发展、招商引资、企业服务、安全监督管理等相关工作。\n二、选调范围\n东丰县事业编制在编在岗人员。\n三、选调岗位及岗位要求\n四、报名条件\n（一）基本条件\n1.遵守中华人民共和国宪法、法律、法规；\n2.具有良好的政治素养，业务素质，品行端正，实绩突出，群众认可；\n3.热爱工作，勤政务实，信念坚定，敢于担当，服从管理，具有较强的业务能力和团结协作精神；\n4.年龄在40周岁以下(1985年9月10日以后出生)，具体出生日期以户籍信息为准;\n5.具有全日制大专及以上学历;\n6.近三年年度考核为“合格”及以上等次；\n7.具备适应岗位要求的身体条件。\n(二)其他资格条件\n1.报考人员应征得所在单位同意；\n2.本次开发区选调岗位全部为管理岗位，自愿同意转为管理岗位并符合管理岗位转岗条件者方可报名。\n(三)有下列情形之一的人员不得参",
-      "apply_start": "2026-09-20",
-      "apply_end": "2026-09-24",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-20",
-        "apply_end": "2026-09-24",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-11 10:52:14",
-      "updated_at": "2026-09-11 10:52:14",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/468985568499712.xlsx"
-      ],
       "position_count": 0,
       "positions": []
     }
