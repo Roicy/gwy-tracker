@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30 07:49:52",
+  "updated_at": "2026-11-30 21:18:17",
   "stats": {
-    "total": 988,
+    "total": 989,
     "by_type": {
-      "省考": 988
+      "省考": 989
     },
     "by_province": {
-      "全国": 927,
+      "全国": 928,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,36 @@
     }
   },
   "notices": [
+    {
+      "id": 989,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "00288f90f4ea62b070727f8b8f58e6266e1b7bd6a2e2aa197f1f5d0b2ed7faee",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1047656人311236职位收录27326考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-11-30 21:03:30",
+      "updated_at": "2026-11-30 21:03:30",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 988,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
@@ -15675,39 +15705,6 @@
         "https://hera.fbstatic.cn/468848437039104.xlsx",
         "https://hera.fbstatic.cn/468848438352896.docx",
         "https://hera.fbstatic.cn/468848439662592.doc"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 489,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468962817101824",
-      "source_hash": "522f622b15e795619ab1b2ec101a34eca742318c1fa803ff1b137cbaea079698",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "遵义市2026年市直事业单位公开选调工作人员公告即将报名贵州 · 选调考试时间表职位表",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据《事业单位人事管理条例》等有关规定，市直有关事业单位拟面向全市公开选调工作人员，现将有关事项公告如下：\n一、选调计划、范围和条件\n（一）选调计划\n本次市直事业单位共计划公开选调工作人员128名，具体岗位信息见《遵义市2026年市直事业单位公开选调工作人员岗位表》（附件1，以下简称《岗位表》），如需咨询，可与选调单位联系。\n（二）选调范围\n1.遵义市及以下机关已进行公务员（参照管理）登记符合岗位条件，并自愿放弃公务员（参照管理）身份的人员。\n2.遵义市及以下事业单位符合岗位条件的人员（不含工勤人员）。\n（三）选调条件\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n2.具有良好的业务素质，品行端正、实绩突出、群众公认；\n3.在遵义市及以下机关事业单位工作满3年；\n4.近3年年度考核没有基本称职（合格）及以下等次和不确定等（档）次（试用期不确定等<档>次除外）；\n5.年龄在40周岁以下（1985年9月14日及以后出生），选调岗位对年龄有特别要求的以《岗位表》中明确为准；\n6.具有正常履行职责的身体条件和心理素质；",
-      "apply_start": "2026-09-14",
-      "apply_end": "2026-09-18",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-14",
-        "apply_end": "2026-09-18",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-11 10:52:20",
-      "updated_at": "2026-09-11 10:52:20",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/468962818595840.xlsx",
-        "https://hera.fbstatic.cn/468962819905536.docx"
       ],
       "position_count": 0,
       "positions": []
