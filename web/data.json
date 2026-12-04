@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03 11:24:38",
+  "updated_at": "2026-12-04 07:57:31",
   "stats": {
-    "total": 989,
+    "total": 991,
     "by_type": {
-      "省考": 989
+      "省考": 991
     },
     "by_province": {
-      "全国": 928,
+      "全国": 930,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,66 @@
     }
   },
   "notices": [
+    {
+      "id": 991,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "78f29bdaa206fa1144bd954c33dd541aba1876df3c3b4fbdfbae2effb68bafa8",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1052695人316597职位收录27736考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-04 07:40:49",
+      "updated_at": "2026-12-04 07:40:49",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 990,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/204",
+      "source_hash": "3c9f7ef725595950a3db4ed7bafd003c5677decc75a97279aaa44d7466729703",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "27国省考公告合集共招299419人203496职位收录43考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-04 07:40:46",
+      "updated_at": "2026-12-04 07:40:46",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 989,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
@@ -15638,73 +15698,6 @@
       "attachment_urls": [
         "https://hera.fbstatic.cn/468825392223232.xlsx",
         "https://hera.fbstatic.cn/468825393271808.xlsx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 491,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468846458195968",
-      "source_hash": "bb64c7e92440532b7a36c570a0a9ee71f7c4d71e07d94b52d17025b7caf33826",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "宁都县2026年选调县直事业单位工作人员公告即将报名江西 · 选调考试时间表职位表",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步优化县直单位工作人员结构，促进行业系统之间工作人员合理流动，补充县直事业单位干部力量。决定组织实施2026年县直事业单位工作人员公开选调工作。现将有关事项公告如下：\n一、选调岗位计划\n本次计划公开选调县直事业单位工作人员15名，选调岗位及具体条件要求见《宁都县2026年选调县直事业单位\n工作人员岗位表》（见附件2）。\n二、选调对象范围\n本次选调县直事业单位工作人员，限从我县中小学(幼儿园)教师(不含用人备案数)、乡镇事业编制工作人员中选调。\n三、选调原则及方法\n坚持“公开、平等、竞争、择优”的原则，采取笔试、面试、考察，择优选调。\n四、选调条件\n（一）应具备的基本条件\n1.现实表现良好，有较强的政治素质和专业素养，事业心和责任心强，能服从组织安排。\n2.参加县直事业单位工作人员选调的，乡镇事业干部需正式在编且在本单位工作满3年及以上；教师类人员需正式在编且在岗满3年及以上（有服务期要求的定向类师范生需服务期满后才能报名）；“三支一扶”“特岗教师”人员的服务期计算工作年限，但需要正式在编在岗1年及以上。计算时间均截止到2026年9月。\n3.参加选调人员，近三年（2023年、202",
-      "apply_start": "2026-09-12",
-      "apply_end": "2026-09-13",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-12",
-        "apply_end": "2026-09-13",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-11 10:52:25",
-      "updated_at": "2026-09-11 10:52:25",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/468846460214272.doc",
-        "https://hera.fbstatic.cn/468846461786112.xlsx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 490,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468848435287040",
-      "source_hash": "6e2bdaeab59d4107bfa1d479a534778bab85b6583958124b45aa37607678f9db",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年度和县部分事业单位公开选调工作人员公告报名结束安徽 · 选调考试时间表职位表",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据工作需要，我县部分事业单位面向全县公开选调工作人员。现将有关事项公告如下：\n一、选调标准和原则\n坚持德才兼备的选人标准和“公开、公平、竞争、择优”的原则。\n二、选调计划和岗位\n本次计划面向全县公开选调事业单位工作人员3名，具体岗位及选调资格条件详见《2026年度和县部分事业单位公开选调工作人员岗位计划表》（附件1）。\n三、选调范围和条件\n本县范围内事业单位正式在编在岗人员中符合选调条件的人员，且必须符合以下条件：\n（一）政治素质、业务素质良好，品行端正，勤奋敬业；\n（二）具有公开选调岗位要求的工作能力、专业条件和任职经历；\n（三）试用期满考核及年度考核均为合格及以上等次；\n（四）年龄要求详见岗位计划表，如年龄要求38周岁以下，为1987年9月1日及以后出生，其他涉及年龄计算依此类推；\n（五）身体健康；\n（六）法律、法规规定的其他条件。\n有下列情形之一的人员，不得报考：\n（一）涉嫌违纪违法正在接受审查尚未作出结论的；\n（二）受处分期间或未满影响期限的；\n（三）按照国家有关规定，到定向单位工作未满服务年限或有其他限制性规定的；\n（四）尚在服务期、试用期或任职试用期的；\n（五）选调后构成",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-11 10:52:24",
-      "updated_at": "2026-09-11 10:52:24",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/468848437039104.xlsx",
-        "https://hera.fbstatic.cn/468848438352896.docx",
-        "https://hera.fbstatic.cn/468848439662592.doc"
       ],
       "position_count": 0,
       "positions": []
