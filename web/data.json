@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-05 23:16:51",
+  "updated_at": "2026-12-06 07:10:16",
   "stats": {
-    "total": 1008,
+    "total": 1009,
     "by_type": {
-      "省考": 1008
+      "省考": 1009
     },
     "by_province": {
-      "全国": 947,
+      "全国": 948,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,36 @@
     }
   },
   "notices": [
+    {
+      "id": 1009,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "87af9f7d647e3a61ed96ded8269040ec9693924972db3660c60a7a7d88e71ba1",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1053350人316947职位收录27779考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-06 06:54:38",
+      "updated_at": "2026-12-06 06:54:38",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1008,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
@@ -15692,36 +15722,6 @@
       "tags": [],
       "first_seen_at": "2026-09-14 12:13:41",
       "updated_at": "2026-09-14 12:13:41",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 509,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "32a33a49443afd42dc20184943e0afc0fbf33ed1adbac5c9e50dc8536fbc2e46",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招733166人142981职位收录19377考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-14 12:13:40",
-      "updated_at": "2026-09-14 12:13:40",
       "is_active": 1,
       "attachment_urls": [],
       "position_count": 0,
