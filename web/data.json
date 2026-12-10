@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09 20:38:26",
+  "updated_at": "2026-12-10 09:33:31",
   "stats": {
-    "total": 1017,
+    "total": 1019,
     "by_type": {
-      "省考": 1017
+      "省考": 1019
     },
     "by_province": {
-      "全国": 956,
+      "全国": 958,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,77 @@
     }
   },
   "notices": [
+    {
+      "id": 1019,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/463902742958081",
+      "source_hash": "7d8fbdcf2efd783221ec655f5f24273806f4136d2ff704b9a90ac8c4218817d4",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年度吉林省各级机关考试录用公务员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据公务员法和《公务员录用规定》等法律法规，将组织实施2026年度全省各级机关（含参照公务员法管理单位，下同）考试录用一级主任科员及以下和其他相当职级层次公务员（含参照公务员法管理单位工作人员，下同）工作。现将有关事项公告如下：\n一、报考相关条件要求\n（一）报考条件\n免费报考咨询 考情随时掌握 尽在粉笔\n1.具有中华人民共和国国籍。\n免费报考咨询 考情随时掌握 尽在粉笔\n2.拥护中华人民共和国宪法，拥护中国共产党领导和社会主义制度。\n免费报考咨询 考情随时掌握 尽在粉笔\n3.具有良好的政治素质和道德品行。\n免费报考咨询 考情随时掌握 尽在粉笔\n4.具有正常履行职责的身体条件和心理素质。\n免费报考咨询 考情随时掌握 尽在粉笔\n5.具有符合职位要求的工作能力。\n免费报考咨询 考情随时掌握 尽在粉笔\n6.18周岁以上、38周岁以下（1987年2月至2008年2月期间出生），对于2026年应届硕士、博士研究生放宽到43周岁以下（1982年2月以后出生）。\n免费报考咨询 考情随时掌握 尽在粉笔\n报考选调生职位的，年龄在18周岁以上、33周岁以下（1992年2月至2008年2月期间出生）；报考乡镇",
+      "apply_start": "2025-02-02",
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2025-02-02",
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-10 09:17:56",
+      "updated_at": "2026-12-10 09:17:56",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/463902913270784.xls",
+        "https://hera.fbstatic.cn/463902915891201.xls",
+        "https://hera.fbstatic.cn/463902916676608.xls",
+        "https://hera.fbstatic.cn/463902917724160.xls",
+        "https://hera.fbstatic.cn/463902919300096.xls",
+        "https://hera.fbstatic.cn/463902920086528.xls",
+        "https://hera.fbstatic.cn/463902920871936.xls",
+        "https://hera.fbstatic.cn/463902921919489.xls",
+        "https://hera.fbstatic.cn/463902922969088.xls",
+        "https://hera.fbstatic.cn/463902924015616.xls"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1018,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "01fee265879b5c03d071bb7c0045451845af67a50d6aa94a9328b2831fee6674",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1055669人317866职位收录28197考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-10 09:17:55",
+      "updated_at": "2026-12-10 09:17:55",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1017,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
@@ -15669,69 +15740,6 @@
       "attachment_urls": [
         "https://hera.fbstatic.cn/469103533822976.xls",
         "https://hera.fbstatic.cn/469103535132672.xls"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 519,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "9f25b93c6e8a3555d8b75264c7a967193d31ff78ac4befa01f3caa0d550b15d2",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招730140人144431职位收录19734考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 03:59:20",
-      "updated_at": "2026-09-16 03:59:20",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 518,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469098082882560",
-      "source_hash": "95fc0dbfaa512ce92697dc0844ebb992eb0a4e4e3343a9620fed534a69316060",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "随县2026年下半年事业单位公开选调工作人员公告即将报名湖北 · 选调职位表",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为解决部分事业单位工作人员紧缺问题，根据《随县事业单位工作人员调配管理办法》，经研究同意开展随县\n2026\n年下半年事业单位公开选调工作，现将有关事项公告如下：\n一、选调岗位\n本次全县计划选调事业单位工作人员\n22\n名，具体岗位及资格条件详见《随县\n2026\n年下半年事业单位公开选调工作人员岗位表》（附件\n1\n，以下简称《岗位表》）。\n二、选调条件\n1\n、具有良好的政治、业务素质，品行端正，实绩突出，群众认可；\n2\n、随县事业编制在编在岗人员；\n3\n、事业单位年度考核近两年均为合格及以上等次；\n4\n、大学专科及以上文化程度；\n5\n、在现服务单位工作满\n2\n年及以上，身体健康；\n6\n、近三年未受过党政纪处分；\n7\n、符合公开选调职位要求的其他资格条件（见岗位表）；\n8\n、符合法律、法规规定的其他条件。\n有下列情形之一的不得参加公开选调：在试用期内或未满最低服务年限的；涉嫌违纪违法正在接受有关专门机关调查审查尚未作出结论的；受到诫勉、组织处理或者党纪政务处分等影响期未满或者期满影响使用的；正在接受审计机关审计的；被依法列为失信联合惩戒对象的；法律、法规、政策规定的其他情形。\n报名人员不能申",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-15 16:36:11",
-      "updated_at": "2026-09-15 16:36:11",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469101518461952.xlsx",
-        "https://hera.fbstatic.cn/469101519247360.docx"
       ],
       "position_count": 0,
       "positions": []
