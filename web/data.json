@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11 03:26:11",
+  "updated_at": "2026-12-11 20:53:03",
   "stats": {
-    "total": 1029,
+    "total": 1034,
     "by_type": {
-      "省考": 1029
+      "省考": 1034
     },
     "by_province": {
-      "全国": 968,
+      "全国": 973,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,174 @@
     }
   },
   "notices": [
+    {
+      "id": 1034,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471062875764736",
+      "source_hash": "3b38a79f5e5a50672429431105b1c0161a21951f01b1600296d6f69dcef8a45b",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年新邵县交通运输局、林业局所属事业单位公开选调工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据省委组织部《关于进一步规范机关事业单位人员流动调配工作的意见》（湘组发〔2015〕26号）精神及事业单位公开选调的基本原则，结合用人单位工作实际需要，经研究，决定面向全县机关事业单位公开选调编制内工作人员。现将有关事项公告如下：\n一、单位基本情况\n新邵县道路运输服务中心系新邵县交通运输局所属副科级公益一类事业单位；新邵县羊古坳候鸟保护站系新邵县林业局所属正股级公益一类事业单位。\n二、选调原则\n（一）坚持党管干部原则；\n（二）坚持德才兼备、以德为先的用人标准；\n（三）坚持公开、平等、竞争、择优的原则；\n（四）坚持工作需要、人岗相适，注重能力素质与职位要求相结合；\n（五）坚持考试与考察相结合原则。\n三、选调职位、计划及范围\n（一）选调计划及职位\n本次共公开选调工作人员4名，具体职位设置及岗位性质见附件。\n（二）选调对象范围\n全县全额拨款事业单位在编在岗工作人员（工勤人员除外）。\n四、选调人员条件\n应具备以下资格条件：\n1.具有中华人民共和国国籍，遵守国家宪法和法律，政治素质好，拥护中国共产党的领导，廉洁自律；\n2.具有正常履行职责的身体条件和心理素质；\n3.具有岗位要求的其他资格条件（",
+      "apply_start": "2026-12-21",
+      "apply_end": "2026-12-23",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-21",
+        "apply_end": "2026-12-23",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-11 20:38:09",
+      "updated_at": "2026-12-11 20:38:09",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471062877516800.doc",
+        "https://hera.fbstatic.cn/471062878829568.doc",
+        "https://hera.fbstatic.cn/471062880138240.doc",
+        "https://hera.fbstatic.cn/471062881447937.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1033,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471066287306752",
+      "source_hash": "7114068ae783307dcbf75a37a84b63d49fa5c32c76e38bf18cc3b148d116a9f4",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "安康市2026年市级机关公开遴选和公开选调公务员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "一、职位\n本次公开遴选职位为二级主任科员及以下职级，公开选调职位为市级机关副科长职务（见附件1）。\n二、报考范围和条件\n（一）公开遴选\n1.报名范围\n（1）安康市所属县（市、区）及以下机关中已进行公务员登记备案且在编在岗的公务员。\n（2）安康市所属县（市、区）及以下参照公务员法管理单位中已进行参照登记备案且在编在岗的工作人员。\n中、省、市级机关设在安康市辖区内基层的单位（包括垂直管理单位、派出单位），恒口示范区符合上述条件和有关规定的也可报名。\n2.报考条件\n报考者应当具备《公务员公开遴选办法》要求的资格条件，同时具备下列条件：\n（1）具有2年及以上基层工作经历；\n（2）除报考专门面向选调生职位外，应当在本级机关工作2年及以上；\n（3）近3年年度考核没有基本称职以下等次；\n（4）年龄在38周岁及以下；\n（5）具有大学本科及以上文化程度；\n（6）符合公开遴选职位要求的工作能力、任职经历、资格条件；\n（7）法律法规规定的其他资格条件。\n3.不得参加公开遴选的情形\n（1）被开除中国共产党党籍的；\n（2）被依法列为失信联合惩戒对象的；\n（3）涉嫌违纪违法正在接受有关专门机关审查调查尚未作出结论",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-11 20:38:07",
+      "updated_at": "2026-12-11 20:38:07",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471066288796672.xls",
+        "https://hera.fbstatic.cn/471066290368512.xls",
+        "https://hera.fbstatic.cn/471066291681280.xls"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1032,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471066755759104",
+      "source_hash": "cefeca7f421faffd0ab201dc3af1598f0f4a4639369ea5577f5f8db40e2ad9ea",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年大竹县县级机关事业单位公开考调工作人员的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为进一步拓宽选人用人渠道，激发干事创业活力，切实加强人才队伍建设，优化干部队伍结构，我县拟公开考调一批机关事业单位工作人员。现将有关考调事宜公告如下：\n一、考调名额\n本次考调工作人员70名，其中：公务员22人、参照公务员法管理工作人员13人、事业单位工作人员35名。\n二、考调对象\n大竹县机关事业单位符合本公告及相应职位条件的在编在岗人员。报经上级主管部门同意，部分职位面向达州市各级机关事业单位在编在岗、符合岗位条件的人员。本次考调不含工勤人员。\n三、考调条件\n（一）报名人员应具备下列资格条件：\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，具有良好的业务素质，品行端正，实绩突出，群众公认；\n2.年龄40周岁及以下（截止时间为2026年12月17日）；\n3.应当在本级机关事业单位工作满2年以上，且在本单位工作满1年以上；近3年年度考核没有基本称职（基本合格）以下等次；\n4.具有符合职位要求的文化程度和工作能力。其中，拟报职位的“专业”条件，指与“要求的学历”所对应的专业；\n5.具有正常履行职责的身体条件和心理素质；",
+      "apply_start": "2026-12-18",
+      "apply_end": "2026-12-17",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-18",
+        "apply_end": "2026-12-17",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-11 20:38:06",
+      "updated_at": "2026-12-11 20:38:06",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471066757511168.xls",
+        "https://hera.fbstatic.cn/471066758820864.doc",
+        "https://hera.fbstatic.cn/471066760392704.docx",
+        "https://hera.fbstatic.cn/471066761968640.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1031,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471068675961856",
+      "source_hash": "88ffe551d14354f14248d2e0f42b55d7335046fa1f79074dfe82ad4fd63f15e9",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年下半年丽水市莲都区公开选调、选聘机关事业单位工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据工作需要，经研究，决定开展2026年下半年丽水市莲都区公开选调、选聘机关事业单位工作人员工作。现将有关事项公告如下：\n一、计划和职位\n根据编制空缺情况和实际用人需求，全区各级机关事业单位（以下统称选调、选聘单位）共安排12个计划。\n二、范围和资格条件\n（一）选调、选聘范围及对象\n面向莲都区范围内在编在岗的机关事业单位工作人员（部分岗位同时面向丽水市范围内在编在岗机关事业单位工作人员）。\n（二）资格条件\n1.报名人员应当具备下列资格条件：\n（1）政治立场坚定、政治素质过硬，忠诚拥护“两个确立”、坚决做到“两个维护”；\n（2）具有良好的业务素质，品行端正，实绩突出，群众公认；\n（3）除选调、选聘职位有特殊要求外，年龄在38周岁及以下（1987年12月以后出生）；\n（4）具有国家承认的大学本科及以上学历；\n（5）在现单位工作1年以上，在本级机关工作2年以上；\n（6）历年年度考核均为称职（合格）以上等次（含试用期不定等次〈不确定档次〉）；\n（7）具备选调、选聘职位要求的工作能力和任职经历；\n（8）具有正常履行职责的身体条件和心理素质；\n（9）符合选调、选聘职位要求的其他资格条件；\n（10）",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-11 20:38:05",
+      "updated_at": "2026-12-11 20:38:05",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471068677976064.xls",
+        "https://hera.fbstatic.cn/471068679814145.doc",
+        "https://hera.fbstatic.cn/471068681648128.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1030,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "9049c74547a5acbd2f0d53b3b61b79e420c5595570d19c881d00e71097a4037b",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1056888人316470职位收录28335考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-11 20:38:03",
+      "updated_at": "2026-12-11 20:38:03",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1029,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/470998069572608",
@@ -15587,167 +15755,6 @@
       "is_active": 1,
       "attachment_urls": [
         "https://hera.fbstatic.cn/466214450825216.xls"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 534,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/466214447240192",
-      "source_hash": "f002f947632b537fb66df1a2f038f1f8ca2f39958083e0e88ce29112f710137d",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年度菏泽市各级机关补充录用公务员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据2026年度菏泽市各级机关考试录用公务员工作安排，结合录用情况和用人需求，部分职位需要进行补充录用。现将有关事项公告如下：\n一、报考条件\n除具备《2026年度菏泽市各级机关考试录用公务员公告》规定的资格条件外，报考者还应当同时符合以下条件：\n免费报考咨询 考情随时掌握 尽在粉笔\n（一）参加了2026年度山东省各级机关考试录用公务员笔试。\n免费报考咨询 考情随时掌握 尽在粉笔\n（二）笔试成绩应达到合格分数线以上。A类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于55分，且行政职业能力测验单科成绩不低于50分；B类、C类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于50分，且行政职业能力测验单科成绩不低于45分。\n免费报考咨询 考情随时掌握 尽在粉笔\n（三）参加的考试类别、科目必须符合报考职位对考试类别、科目的要求。\n免费报考咨询 考情随时掌握 尽在粉笔\n（四）符合报考职位所要求的资格条件。\n免费报考咨询 考情随时掌握 尽在粉笔\n（五）在中央和地方各级机关2026年度考试录用公务员工作中，尚未被确定为拟录用人员。\n免费报考咨询 考情随时掌握 尽在粉笔\n二",
-      "apply_start": "2026-05-14",
-      "apply_end": "2026-05-14",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-05-14",
-        "apply_end": "2026-05-14",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:07:58",
-      "updated_at": "2026-09-16 11:07:58",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/466217578728448.xlsx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 533,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/466214572019712",
-      "source_hash": "71ee34a30a1a456087f7c1d2a400961da938b2b996e05a9762f76a551e94cd08",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年度日照市各级机关补充录用公务员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据2026年度日照市各级机关考试录用公务员工作安排，结合录用情况和用人需求，部分职位需要进行补充录用。现将有关事项公告如下：\n一、报考条件\n除具备《2026年度日照市各级机关考试录用公务员公告》规定的资格条件外，报考者还应当同时符合以下条件：\n免费报考咨询 考情随时掌握 尽在粉笔\n（一）参加了2026年度山东省各级机关考试录用公务员笔试。\n免费报考咨询 考情随时掌握 尽在粉笔\n（二）笔试成绩达到合格分数线以上。A类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于55分，且行政职业能力测验单科成绩不低于50分；B类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于50分，且行政职业能力测验单科成绩不低于45分；C类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于45分，且行政职业能力测验单科成绩不低于40分。\n免费报考咨询 考情随时掌握 尽在粉笔\n（三）参加的考试类别、科目必须符合报考职位对考试类别、科目的要求。\n免费报考咨询 考情随时掌握 尽在粉笔\n（四）符合报考职位所要求的资格条件。\n免费报考咨询 考情随时掌握 尽在粉笔\n（五）在中央和地方各",
-      "apply_start": "2026-05-14",
-      "apply_end": "2026-05-14",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-05-14",
-        "apply_end": "2026-05-14",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:07:57",
-      "updated_at": "2026-09-16 11:07:57",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/466220573198336.xlsx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 532,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/466215566593025",
-      "source_hash": "5f713725272da725dc0f8075eeda38265759f00527e4a0f595fc7b3a108866a3",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年度泰安市各级机关补充录用公务员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据2026年度泰安市各级机关考试录用公务员工作安排，结合录用情况和用人需求，部分职位需要进行补充录用。现将有关事项公告如下：\n一、报考条件\n除具备《2026年度泰安市各级机关考试录用公务员公告》规定的资格条件外，报考者还应当同时符合以下条件：\n免费报考咨询 考情随时掌握 尽在粉笔\n（一）参加了2026年度山东省各级机关考试录用公务员笔试。\n免费报考咨询 考情随时掌握 尽在粉笔\n（二）笔试成绩达到合格分数线以上。\n免费报考咨询 考情随时掌握 尽在粉笔\nA类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于50分，且行政职业能力测验单科成绩不低于45分;\n免费报考咨询 考情随时掌握 尽在粉笔\nB类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于45分，且行政职业能力测验单科成绩不低于40分;\n免费报考咨询 考情随时掌握 尽在粉笔\nC类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于45分，且行政职业能力测验单科成绩不低于40分。\n免费报考咨询 考情随时掌握 尽在粉笔\n（三）参加的考试类别、科目必须符合报考职位对考试类别、科目的要求。\n免费报考咨询 ",
-      "apply_start": "2026-05-14",
-      "apply_end": "2026-05-14",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-05-14",
-        "apply_end": "2026-05-14",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:07:56",
-      "updated_at": "2026-09-16 11:07:56",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/466215568345088.xlsx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 531,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/466215359501312",
-      "source_hash": "46c212cdc8eb70ee3852789255f77013cddd2a5ba381c1374171f251590eb153",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年度临沂市各级机关补充录用公务员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据2026年度临沂市各级机关考试录用公务员工作安排，结合录用情况和用人需求，部分职位需要进行补充录用。现将有关事项公告如下：\n一、报考条件\n除具备《2026年度临沂市各级机关考试录用公务员公告》规定的资格条件外，报考者还应当同时符合以下条件：\n免费报考咨询 考情随时掌握 尽在粉笔\n（一）参加了2026年度山东省各级机关考试录用公务员笔试。\n免费报考咨询 考情随时掌握 尽在粉笔\n（二）笔试成绩达到合格分数线以上。A类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于55分，且行政职业能力测验单科成绩不低于50分；B类、C类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于50分，且行政职业能力测验单科成绩不低于45分。\n免费报考咨询 考情随时掌握 尽在粉笔\n（三）参加的考试类别、科目必须符合报考职位对考试类别、科目的要求。\n免费报考咨询 考情随时掌握 尽在粉笔\n（四）符合报考职位所要求的资格条件。\n免费报考咨询 考情随时掌握 尽在粉笔\n（五）在中央和地方各级机关2026年度考试录用公务员工作中，尚未被确定为拟录用人员。\n免费报考咨询 考情随时掌握 尽在粉笔\n二、",
-      "apply_start": "2026-05-14",
-      "apply_end": "2026-05-14",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-05-14",
-        "apply_end": "2026-05-14",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:07:55",
-      "updated_at": "2026-09-16 11:07:55",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/466215361253376.xlsx",
-        "https://hera.fbstatic.cn/466217756461056.xlsx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 530,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/466214921979904",
-      "source_hash": "d386442502e59bfd9c11e4d25716a3ed9adeba02bd559b1fd1286e571e55f7fa",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年度济南市各级机关补充录用公务员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据2026年度济南市各级机关考试录用公务员工作安排，结合录用情况和用人需求，部分职位需要进行补充录用。现将有关事项公告如下：\n一、报考条件\n除具备《2026年度济南市各级机关考试录用公务员公告》规定的资格条件外，报考者还应当同时符合以下条件：\n免费报考咨询 考情随时掌握 尽在粉笔\n（一）参加了2026年度山东省各级机关考试录用公务员笔试。\n免费报考咨询 考情随时掌握 尽在粉笔\n（二）笔试成绩达到合格分数线以上。A类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于55分，且行政职业能力测验单科成绩不低于50分；B类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于50分，且行政职业能力测验单科成绩不低于45分；C类笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于50分，且行政职业能力测验单科成绩不低于45分。重点扶持区域基层职位和急需紧缺专业职位笔试成绩（按行政职业能力测验、申论、专业科目百分制合成）不低于50分，且行政职业能力测验单科成绩不低于45分。\n免费报考咨询 考情随时掌握 尽在粉笔\n（三）参加的考试类别、科目必须符合报考职位对考试类别、",
-      "apply_start": "2026-05-14",
-      "apply_end": "2026-05-14",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-05-14",
-        "apply_end": "2026-05-14",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:07:54",
-      "updated_at": "2026-09-16 11:07:54",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/466214923473920.xlsx"
       ],
       "position_count": 0,
       "positions": []
