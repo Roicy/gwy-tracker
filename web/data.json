@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-12 11:11:53",
+  "updated_at": "2026-12-13 02:54:56",
   "stats": {
-    "total": 1038,
+    "total": 1039,
     "by_type": {
-      "省考": 1038
+      "省考": 1039
     },
     "by_province": {
-      "全国": 977,
+      "全国": 978,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,36 @@
     }
   },
   "notices": [
+    {
+      "id": 1039,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "73c1ffc31d20a0d87456a434a3142491b26961e32681ddde88e903b6cdb220f7",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1057149人315512职位收录28361考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-13 02:39:20",
+      "updated_at": "2026-12-13 02:39:20",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1038,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471085843773440",
@@ -15720,39 +15750,6 @@
       "attachment_urls": [
         "https://hera.fbstatic.cn/469101518461952.xlsx",
         "https://hera.fbstatic.cn/469101519247360.docx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 539,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469103532333056",
-      "source_hash": "b391b07024a991a870773571febce7d84888a931d12708397c0b087ed4ef1c55",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年德宏州州级事业单位公开选调工作人员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据《德宏州事业单位公开选调工作人员办法》规定，经研究，决定统一开展2026年州级事业单位公开选调工作人员工作。现将有关事项公告如下：\n一、公开选调岗位\n公开选调岗位为州级直属事业单位和部门所属事业单位管理岗位和专业技术岗位。详见《2026年德宏州州级事业单位公开选调工作人员岗位表》（附件1）（以下简称《岗位表》）。\n二、报名范围及条件\n（一）报名范围\n全州县（市）及以下事业单位（除参照公务员法管理单位外）中在编在岗符合报名条件的管理人员和专业技术人员。\n（二）资格条件\n1.报考人员应当具备下列资格条件\n（1）政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n（2）具有良好的业务素质，品行端正，实绩突出，群众公认。\n（3）选调人员从事工作或所学专业与岗位需求相符。\n（4）年龄要求45周岁以下的，为1980年9月1日及以后出生；年龄要求40周岁以下的，为1985年9月1日及以后出生；年龄要求38周岁以下的，为1987年9月1日及以后出生。\n（5）具有正常履行职责的身体条件和心理素质。\n（6）符合拟选调岗位所需的资格条件。",
-      "apply_start": "2026-09-20",
-      "apply_end": "2026-09-24",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-20",
-        "apply_end": "2026-09-24",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:04",
-      "updated_at": "2026-09-16 11:08:04",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469103533822976.xls",
-        "https://hera.fbstatic.cn/469103535132672.xls"
       ],
       "position_count": 0,
       "positions": []
