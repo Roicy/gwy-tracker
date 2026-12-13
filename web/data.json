@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13 02:54:56",
+  "updated_at": "2026-12-13 17:31:23",
   "stats": {
-    "total": 1039,
+    "total": 1040,
     "by_type": {
-      "省考": 1039
+      "省考": 1040
     },
     "by_province": {
-      "全国": 978,
+      "全国": 979,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,36 @@
     }
   },
   "notices": [
+    {
+      "id": 1040,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
+      "source_hash": "8421210be92b6ca75f14b0bce9cced358dff761e6a76918ff201a1f562a19f82",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "26年国企考试合集共招1057324人315455职位收录28381考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-13 17:16:29",
+      "updated_at": "2026-12-13 17:16:29",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1039,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
@@ -15718,39 +15748,6 @@
       "updated_at": "2026-09-16 11:08:07",
       "is_active": 1,
       "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 540,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469098082882560",
-      "source_hash": "713b649c76c4bbb5796016b130888258d630edba11249cb90b23bcd3cfdc3525",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "随县2026年下半年事业单位公开选调工作人员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为解决部分事业单位工作人员紧缺问题，根据《随县事业单位工作人员调配管理办法》，经研究同意开展随县\n2026\n年下半年事业单位公开选调工作，现将有关事项公告如下：\n一、选调岗位\n本次全县计划选调事业单位工作人员\n22\n名，具体岗位及资格条件详见《随县\n2026\n年下半年事业单位公开选调工作人员岗位表》（附件\n1\n，以下简称《岗位表》）。\n二、选调条件\n1\n、具有良好的政治、业务素质，品行端正，实绩突出，群众认可；\n2\n、随县事业编制在编在岗人员；\n3\n、事业单位年度考核近两年均为合格及以上等次；\n4\n、大学专科及以上文化程度；\n5\n、在现服务单位工作满\n2\n年及以上，身体健康；\n6\n、近三年未受过党政纪处分；\n7\n、符合公开选调职位要求的其他资格条件（见岗位表）；\n8\n、符合法律、法规规定的其他条件。\n有下列情形之一的不得参加公开选调：在试用期内或未满最低服务年限的；涉嫌违纪违法正在接受有关专门机关调查审查尚未作出结论的；受到诫勉、组织处理或者党纪政务处分等影响期未满或者期满影响使用的；正在接受审计机关审计的；被依法列为失信联合惩戒对象的；法律、法规、政策规定的其他情形。\n报名人员不能申",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:05",
-      "updated_at": "2026-09-16 11:08:05",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469101518461952.xlsx",
-        "https://hera.fbstatic.cn/469101519247360.docx"
-      ],
       "position_count": 0,
       "positions": []
     }
