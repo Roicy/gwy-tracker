@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13 17:31:23",
+  "updated_at": "2026-12-14 07:50:29",
   "stats": {
-    "total": 1040,
+    "total": 1044,
     "by_type": {
-      "省考": 1040
+      "省考": 1044
     },
     "by_province": {
-      "全国": 979,
+      "全国": 983,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,135 @@
     }
   },
   "notices": [
+    {
+      "id": 1044,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471127962973184",
+      "source_hash": "dd0a19651414458ebd9d96a0e88658cb283c08528aa23083368de12b89ff0eac",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "关于重新遴选县委、县政府法律顾问相关事宜的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为贯彻落实国家和省关于推行法律顾问制度工作部署,提高县委、县政府依法决策的能力和水平,现就重新公开遴选县委、县政府法律顾问单位和法律顾问的有关事项公告如下:\n一、法律顾问单位入选范围及报名条件\n(一)入选范围\n律师事务所和法学教学机构、法学研究机构等单位。\n(二)报名条件\n1.依法经司法行政机关批准设立且正在执业中,或依法设立具有较强的法学研究和法律实践能力;\n2.有专职执业律师1人以上,或从事法律教学、研究人员10人以上;\n3.单位信誉良好,在其所从事的专业领域具有较高的社会知名度和影响力。\n二、法律顾问入选范围及报名条件\n(一)入选范围\n精通民商法、行政法的执业律师;从事法学教学、法学理论研究、社会治理、公共管理、法律咨询服务等领域的专家学者、法律实务工作者。\n(二)报名条件\n1.遵守宪法和法律,拥护党的路线、方针和政策,具有良好的职业品德、纪律意识和社会责任感;\n2.法学教学机构和法学科研机构的教师、研究人员,应当具有副高以上职称;律师等法律实务工作者,应当具有法律执业资格证书,办理过具有较大影响的涉法事项,法律业务能力突出;\n3.年龄原则在30周岁以上、70周岁以下,身体健康;",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-14 07:34:45",
+      "updated_at": "2026-12-14 07:34:45",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471127964463104.doc",
+        "https://hera.fbstatic.cn/471127965514752.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1043,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471129892878336",
+      "source_hash": "a9a6ee55edd3dd07a02447df98c170cc556f2a973812f9de6e4cd2751801ec84",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "中共松潘县委组织部关于松潘县2026年公开考调公务员（参公人员）的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "按照《公务员转任规定》《松潘县机关事业单位工作人员调动管理办法》等相关规定和工作需要，为进一步拓宽选人用人渠道，优化干部队伍结构，经研究决定开展松潘县2026年公开考调工作，现将有关事项公告如下：\n一、考调原则\n按照公开、平等、竞争、择优的原则，公开报名，统一考试，择优考调。\n二、考调名额和职位\n本次公开考调公务员（含参照公务员法管理机关〈单位〉的工作人员，下同）共2名，具体职位及报考条件详见附件1《松潘县2026年公开考调职位情况表》。\n三、考调对象及资格条件\n（一）考调对象\n符合考调条件的四川省内各级机关（单位）已进行公务员登记（参公登记）且在编在岗的公务员（参公人员）。\n（二）报考条件\n1.政治立场坚定，政治素质过硬，道德品行良好；\n2.近3年年度考核均为称职（合格）及以上等次，并经所在单位、主管部门和同级组织、人社部门同意报考；\n3.具有良好的业务能力，实绩突出，群众公认；\n4.一般应具有大学专科及以上学历，40周岁以下（1987年12月14日之后出生）；\n5.具有本公告具体招聘职位的条件和资格（详见附件1）；\n6.具有正常履行职责的身体条件和心理素质；\n7.符合法律法规规定和",
+      "apply_start": "2026-12-14",
+      "apply_end": "2026-12-17",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-14",
+        "apply_end": "2026-12-17",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-14 07:34:42",
+      "updated_at": "2026-12-14 07:34:42",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471129894892544.xlsx",
+        "https://hera.fbstatic.cn/471129897512960.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1042,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471133704187904",
+      "source_hash": "d7a678203711514ef0a6740fc33294a4336410e6f64743c34550a5b8265025d4",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "临澧县2026年部分机关事业单位公开选调工作人员公告（第二批）",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据公务员法和《湖南省公务员转任实施办法》《湖南省公务员公开遴选实施办法》《关于进一步规范机关事业单位人员流动调配工作的意见》等有关规定，经研究，决定开展临澧县2026年部分机关事业单位公开选调工作人员工作（第二批）。现将有关事项公告如下：\n一、岗位及数量\n面向全县非领导职务公务员（含参管人员，下同）公开选调3人；面向全县事业编制人员（工勤岗位人员除外）公开选调事业单位工作人员3人。具体岗位及数量详见《临澧县2026年第二批公开选调岗位计划及条件表》（附件1）。\n二、报名范围与条件\n（一）报名范围\n面向临澧县县级及以下机关事业单位工作人员（包括垂直管理单位、派出单位等）。\n（二）报名人员应当具备下列资格条件\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”；\n2.具有良好的业务素质，品行端正，实绩突出，群众公认；\n3.一般应当在本级机关事业单位工作2年以上（含试用期），且在现单位工作1年以上，年度考核没有基本称职（基本合格）以下等次（试用期内年度考核不确定等次除外）；\n4.具有公开选调职位要求的文化程度、工作能力和其",
+      "apply_start": "2026-12-16",
+      "apply_end": "2026-12-22",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-16",
+        "apply_end": "2026-12-22",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-14 07:34:40",
+      "updated_at": "2026-12-14 07:34:40",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471133705944064.xlsx",
+        "https://hera.fbstatic.cn/471133707253760.xls"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1041,
+      "source_url": "https://m.fenbi.com/page/exams-collection-detail/205",
+      "source_hash": "e43d01bc88bd18506f8f179991cb7f1adc6c329f51f5844a1d5f4e3a6ad6c945",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "27选调生汇总共招1648人1916职位收录15考试",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": null,
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-14 07:34:39",
+      "updated_at": "2026-12-14 07:34:39",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1040,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
@@ -15614,140 +15743,6 @@
       "attachment_urls": [
         "https://hera.fbstatic.cn/469005872600064.docx"
       ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 544,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469007328892928",
-      "source_hash": "1feb3ca27cc796bd6a6b3409ad2fec12e4fc9440c25421acefc450709da7d2e7",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年庐江县部分事业单位县内选调公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "经县委编委会议研究同意，县委统战部所属事业单位县民族宗教服务中心、县教体局所属事业单位县教研室面向县内事业单位选调3名事业编制工作人员，现就有关事项公告如下：\n一、选调计划\n共3名（县民族宗教服务中心1名、县教研室2名），具体选调岗位及相关条件详见《2026年部分事业单位县内选调岗位表》（附件1）。\n二、选调范围\n1.县民族宗教服务中心：全县财政全供事业单位在编在聘人员（教体系统所属学校教师、卫健系统所属医院职工除外）。\n2.县教研室：全县教体系统财政全供在编在聘事业单位工作人员。\n三、选调条件\n（一）基本条件\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”；\n2.遵纪守法、品行端正、廉洁自律、服从组织安排，工作能力和工作责任心强，具有良好的职业道德；\n3.进入我县事业单位工作满2年（即与事业单位签订的《事业单位聘用合同》聘用起始时间在2024年9月1日及以前，其他涉及聘用时间计算的依此类推）。其中，属于县外选调的教师，须在我县农村学校任教满5年；\n4.近3年年度考核须达到合格及以上档次（2023-2025年度，含",
-      "apply_start": "2026-09-14",
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-14",
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:11",
-      "updated_at": "2026-09-16 11:08:11",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469007330644992.xlsx",
-        "https://hera.fbstatic.cn/469007331954688.docx",
-        "https://hera.fbstatic.cn/469007333268480.docx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 543,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469007855279104",
-      "source_hash": "37eb4e3d95cef26d1a1173384b58c8b5500117cb067741f1fb00e707c7b5d058",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年度修水县部分单位公开选调事业编制工作人员公告（三）",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据工作需要,经研究同意,决定公开选调部分单位事业编制工作人员,现将有关事宜公告如下:\n一、选调范围、对象\n全县事业单位在编在岗工作人员。\n二、选调岗位、人数\n见附件1:选调岗位表\n三、选调条件\n(一)选调人员应具备下列资格条件\n1.身体健康、事业心强、作风正派;\n2.教师近五年年度考核和师德考核均为合格及以上，其他人员近5年年度考核均为合格及以上等次，试用期考核不定等次的视为合格等次；\n3.符合岗位要求的其他条件(见附件1:选调岗位表)，岗位要求的年龄、工作年限等计算截止日期为2026年9月1日;\n4.法律、法规规定的其他条件。\n(二)具有下列情形之一的,不得报考\n1.被开除中国共产党党籍的;\n2.被依法列为失信联合惩戒对象的;\n3.涉嫌违纪违法正在接受有关的专门机关审查尚未作出结论的;\n4.受处分期间或者未满影响期限的;\n5.按照有关规定构成回避关系的;\n6.参加本县选调考试入闱，尚在试用期内的；\n7.按照国家有关规定,到定向单位工作未满服务年限的,对转任有其他限制性规定的;\n8.法律、法规规定的其他情形。\n四、选调方法和程序\n（一）发布公告\n2026年9月11日前通过县政府网站等",
-      "apply_start": "2026-09-18",
-      "apply_end": "2026-09-01",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-18",
-        "apply_end": "2026-09-01",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:09",
-      "updated_at": "2026-09-16 11:08:09",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469007857555456.xls",
-        "https://hera.fbstatic.cn/469007859913728.doc",
-        "https://hera.fbstatic.cn/469007861485568.docx",
-        "https://hera.fbstatic.cn/469007862799360.doc",
-        "https://hera.fbstatic.cn/469007863846912.docx",
-        "https://hera.fbstatic.cn/469009868197888.pdf"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 542,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469069929142272",
-      "source_hash": "8b44ac73cf7c826506fbca69cc274aae7ee1dc138b2e56b8501cd7192d0297f6",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年邵阳县党委办公室事务中心公开选调工作人员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为充实邵阳县党委办公室事务中心工作力量，优化干部队伍结构，保障单位日常工作正常运转，经研究决定，面向全县各乡镇全额拨款事业单位公开选调工作人员1名（不含教育、卫健系统所属事业单位人员）。为确保选调工作规范有序进行，特制定本实施方案。\n一、选调原则\n（一）坚持党管干部原则；\n（二）坚持德才兼备、以德为先的用人标准；\n（三）坚持公开、平等、竞争、择优的原则；\n（四）坚持工作需要、人岗相适，注重能力素质与职位要求相结合；\n（五）坚持考试与考察相结合原则。\n二、选调职位和计划\n（一）选调计划与选调对象范围\n本次计划公开选调工作人员1名，选调对象为全县各乡镇（不含教育、卫健系统所属事业）全额拨款事业单位在编在岗的管理岗位、专业技术岗位工作人员。具体岗位及资格条件详见《邵阳县党委办公室事务中心2026年公开选调工作人员岗位表》（附件1）。\n（二）选调资格条件\n报名人员须同时具备以下条件：\n1.具有中华人民共和国国籍，遵守国家法律法规；\n2.政治素质过硬，业务能力较强，爱岗敬业，具备正常履行岗位职责的身体条件和心理素质；\n3.具备岗位要求的其他资格条件（见附件1）；\n4.近三年年度考核结果均为称职（",
-      "apply_start": "2026-09-18",
-      "apply_end": "2026-09-01",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-18",
-        "apply_end": "2026-09-01",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:08",
-      "updated_at": "2026-09-16 11:08:08",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469069930632192.docx",
-        "https://hera.fbstatic.cn/469069934042112.docx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 541,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469072902903808",
-      "source_hash": "6c070f5c5f34a55c07a4369fc23c41c10766b6e532e26f59b26ddd8626f4a3c3",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "湖北省面向四川大学定向选调2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步加强湖北省干部队伍优质源头建设，储备一批适应支点建设需要的高素质专业化年轻干部人才，根据有关政策规定，现将面向四川大学定向选调(选聘)2027届优秀大学毕业生有关事项公告如下。\n一、选调(选聘)对象\n四川大学2027届全日制大学本科及以上学历优秀毕业生。\n定向培养、委托培养毕业生，独立学院毕业生，毕业后申请第二学士学位的毕业生，以及通过高等学历继续教育、专升本、职业技能高考等方式取得学历的毕业生，不列入选调(选聘)范围。\n二、选调(选聘)条件\n1.具有中华人民共和国国籍，且无国(境)外永久居留权。\n2.认真学习贯彻习近平新时代中国特色社会主义思想，具有良好的政治素养和家国情怀，作风朴实，品行端正，诚实守信，服从组织安排。\n3.中共党员(含中共预备党员)，或高等教育就读期间具有学生干部经历，或获得过校级及以上表彰奖励。\n4.学习成绩优良，能于2027年1月1日至7月31日期间取得相应学历学位证书(研究生学历报考者证书取得时间可放宽至2027年12月31日，且须持有全日制本科毕业证书及学位证书)。\n5.具有一定的社会实践能力、组织协调能力、人际沟通能力、语言文字表达能力。\n6.大学",
-      "apply_start": "2027-12-31",
-      "apply_end": "2027-12-31",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2027-12-31",
-        "apply_end": "2027-12-31",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:07",
-      "updated_at": "2026-09-16 11:08:07",
-      "is_active": 1,
-      "attachment_urls": [],
       "position_count": 0,
       "positions": []
     }
