@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16 01:18:07",
+  "updated_at": "2026-12-16 12:29:45",
   "stats": {
-    "total": 1052,
+    "total": 1055,
     "by_type": {
-      "省考": 1052
+      "省考": 1055
     },
     "by_province": {
-      "全国": 991,
+      "全国": 994,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,110 @@
     }
   },
   "notices": [
+    {
+      "id": 1055,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471174930264064",
+      "source_hash": "e958b6c1b9324a6610c6cf8842d55729120c9839177c5bb7b4b5e2cac776085b",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "利川市2026年事业单位公开选调工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据《中共利川市委机构编制委员会关于同意有关部门使用编制公开选调人员的通知》（利机编发〔2026〕33号）精神，结合各单位选调要求，现将我市2026年事业单位公开选调工作人员有关事项公告如下。\n一、选调岗位\n具体岗位详见《利川市2026年事业单位公开选调工作人员岗位计划表》（附件1）。\n二、选调范围和条件\n（一）选调范围\n详见附件1。\n（二）选调条件\n1.政治立场坚定，政治素质过硬；\n2.具有良好的业务素质，品行端正，实绩突出，群众公认；\n3.具备选调岗位所需的综合素质、工作能力、专业技能及其他资格条件；\n4.近三年年度考核均为合格及以上等次（不足三年的按实际工作年限）；\n5.具有正常履行职责的身体条件和心理素质；\n6.除公开选调职位对年龄有特殊要求外，年龄在38周岁及以下；\n7.法律、法规规定的其他条件。\n（三）具有下列情形之一的，不得参加本次公开选调\n1.涉嫌违纪违法正在接受有关部门审查尚未作出结论的；\n2.受处分期间或者未满影响期限的；\n3.在试用期内或未满最低服务年限的；\n4.与选调单位人员构成回避关系的；\n5.被依法列为失信联合惩戒对象的人员，尚未解除惩戒的；\n6.法律法规和",
+      "apply_start": "2026-12-18",
+      "apply_end": "2026-12-24",
+      "written_exam": "2026-12-26",
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-18",
+        "apply_end": "2026-12-24",
+        "written_exam": "2026-12-26",
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-16 12:14:23",
+      "updated_at": "2026-12-16 12:14:23",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471174931758080.xlsx",
+        "https://hera.fbstatic.cn/471174933592064.xls"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1054,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471178417305600",
+      "source_hash": "4908f1198a0bbc66c598ca5950cd5cc0451310d3ca6d384e17812bf26bbef90a",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年上高县县直单位公开选调工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为进一步加强我县干部队伍建设，畅通干部交流渠道，优化干部队伍结构，根据用人单位的工作需要，按照“公开、平等、竞争、择优”的原则，现开展2026年上高县县直单位公开选调工作人员工作。现将有关事项公告如下：\n一、选调人数及职位\n共选调工作人员35名，其中，公务员（参照公务员法管理人员，以下简称“参公”）11人，事业编制人员24人。具体职位详见《2026年上高县县直单位公开选调公务员（参照公务员法管理人员）职位表》（附件1）、《2026年上高县县直单位公开选调事业编工作人员职位表》（附件2）。\n二、报考范围和条件\n（一）报考范围\n1.公务员（参公）职位\n（1）上高县范围内机关单位中已进行公务员登记备案且在编在岗的科级以下（不含科级）公务员。\n（2）上高县范围内参照公务员法管理机关（单位）中已进行参照登记备案且在编在岗的科级以下（不含科级）工作人员。\n（3）上高县范围内自2019年后因党政机关和事业单位机构改革，从参照公务员法管理机关（单位）划转安置在非参照公务员法管理事业单位且在编在岗，并在原参照公务员法管理机关（单位）已进行参照登记备案的科级以下（不含科级）工作人员。\n（4）驻县的中央、省",
+      "apply_start": "2006-01-01",
+      "apply_end": "1984-12-31",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2006-01-01",
+        "apply_end": "1984-12-31",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-16 12:14:22",
+      "updated_at": "2026-12-16 12:14:22",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471179348098048.docx",
+        "https://hera.fbstatic.cn/471179349407744.docx",
+        "https://hera.fbstatic.cn/471179350454272.docx",
+        "https://hera.fbstatic.cn/471179351505920.doc",
+        "https://hera.fbstatic.cn/471179352815616.doc",
+        "https://hera.fbstatic.cn/471179354125312.doc",
+        "https://hera.fbstatic.cn/471179356221440.pdf"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1053,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471180414578688",
+      "source_hash": "d3e0fd7fbfb3e3c68444f927727c0dc8ae43fd9c7d587f26930901a4de0c21b3",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "利川市2026年市直机关第二次公开选调公务员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据《中华人民共和国公务员法》《公务员转任规定》《公务员公开遴选办法》《湖北省公务员公开遴选实施细则》等法律法规，市委组织部决定开展利川市2026年市直机关第二次公开选调公务员工作。现将有关事项公告如下：\n一、公开选调职位\n利川市纪委监委机关等5家单位计划公开选调6人。具体职位详见《利川市2026年市直机关第二次公开选调公务员职位表》（附件1）。\n二、报名范围和条件\n（一）报名范围\n利川市所辖乡镇中已进行公务员登记备案且在编在岗的公务员。\n（二）报名人员应当具备下列资格条件\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n2.具有良好的业务素质，品行端正，实绩突出，群众公认。\n3.公务员在乡镇服务期须满5年，选调生须按照分配时政策在乡镇（街道）或村任职满2年，其间不得违规借调或交流到上级机关。\n4.除试用期外，年度考核没有基本称职以下等次。\n5.具有公开选调职位要求的工作能力和任职经历。\n6.除公开选调职位对年龄有特殊要求外，年龄在38周岁以下（1987年12月以后出生）。\n7.具有大学专科以上文化程度。\n8.具",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-16 12:14:21",
+      "updated_at": "2026-12-16 12:14:21",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471180420529152.xls",
+        "https://hera.fbstatic.cn/471180422100992.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1052,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471157972430849",
@@ -15664,99 +15768,6 @@
       "updated_at": "2026-09-17 04:04:08",
       "is_active": 1,
       "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 555,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "0f31068a923c7db333614f498cab242ff891fbe095016381a0dcb8f8cb3e3851",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招735573人145650职位收录19941考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-17 04:04:07",
-      "updated_at": "2026-09-17 04:04:07",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 554,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "89deba86b0f3ce4339191c1ddf78bf4a362a56f13f1b9e1b9dc6f7b4211e0f31",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招732258人145399职位收录19899考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 16:27:36",
-      "updated_at": "2026-09-16 16:27:36",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 553,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468954355619840",
-      "source_hash": "25914b5cd9ca0304539a955db1632060545d1406d856075b6d1ab39047dc25cc",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "上海市2027年度选调应届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步加强上海高素质专业化干部队伍建设，现决定在部分高校开展上海市2027年度选调应届优秀大学毕业生工作。具体公告如下：\n一、选调对象及数量\n根据上海干部队伍结构需求，2027年选调450名左右应届优秀大学毕业生。\n选调对象包括（具体高校名单见附件）：\n（一）北京大学等44所高校应届优秀毕业生；\n（二）中央财经大学等30所高校“双一流”建设学科硕士研究生及以上学历应届优秀毕业生；\n（三）华东政法大学等22所本市高校应届特别优秀毕业生；\n（四）中国科学院大学、上海科技大学、南方科技大学等新型研究型大学硕士研究生及以上学历应届优秀毕业生。\n选调职位一般为上海市市级和地区单位职位（具体详见职位简章）。选调专业类别具体分为综合、政法、数字信息、财经、城市建设等五大类别。\n二、选调条件\n（一）基本条件\n1.拥护党的路线方针政策，思想政治素质好，品学兼优；\n2.具有中华人民共和国国籍；\n3.本科生一般不超过25周岁（2000年9月<含>以后出生），硕士研究生一般不超过30周岁（1995年9月<含>以后出生），博士研究生一般不超过35周岁（1990年9月<含>以后出生），具有参军入伍经历的，年龄要",
-      "apply_start": "2026-09-09",
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": 450,
-      "raw_fields": {
-        "apply_start": "2026-09-09",
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": 450,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:22",
-      "updated_at": "2026-09-16 11:08:22",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/468960766792705.pdf",
-        "https://hera.fbstatic.cn/468960767843328.xlsx"
-      ],
       "position_count": 0,
       "positions": []
     }
