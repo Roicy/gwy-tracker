@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15 05:04:41",
+  "updated_at": "2026-12-16 01:18:07",
   "stats": {
-    "total": 1049,
+    "total": 1052,
     "by_type": {
-      "省考": 1049
+      "省考": 1052
     },
     "by_province": {
-      "全国": 988,
+      "全国": 991,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,106 @@
     }
   },
   "notices": [
+    {
+      "id": 1052,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471157972430849",
+      "source_hash": "3b3b033252d89c9cfa783546d881c822722d91bab60a70748aa0b1bc1bec7bdc",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年祁阳市市直机关事业单位公开选调（聘）工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为进一步加强干部队伍建设，拓宽选人用人渠道，根据《湖南省公务员转任实施办法》《湖南省公务员公开遴选实施办法》《关于进一步规范机关事业单位人员流动调配工作的意见》等有关规定，祁阳市委组织部、市人社局决定开展2026年祁阳市市直机关事业单位公开选调（聘）工作人员工作。现将有关事项公告如下：\n一、选调（聘）职位与计划\n本次市直机关事业单位共计划公开选调（聘）工作人员57名，其中公务员和参公管理身份人员12名，事业编制人员45名。具体职位和资格条件详见《2026年祁阳市市直机关事业单位公开选调（聘）工作人员职位表》(附件1)。\n二、选调（聘）范围与条件\n(一)选调（聘）范围\n公务员或参公选调岗位面向祁阳市具有公务员身份或参照公务员法管理身份的在职在编四级主任科员以下（不含市管四级主任科员）人员进行公开选调。\n事业单位选（聘）岗位面向祁阳市在职在编科级以下（不含市管干部）工作人员进行公开选聘。\n具体要求以职位表为准。\n(二)选调条件\n1.政治立场坚定，政治素质过硬，深刻领悟“两个确立”的决定性意义，能自觉增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n2.具有良好的业务素质，品行端正，实",
+      "apply_start": "2026-12-21",
+      "apply_end": "2026-12-23",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-21",
+        "apply_end": "2026-12-23",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-16 00:58:30",
+      "updated_at": "2026-12-16 00:58:30",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471157973924864.xlsx",
+        "https://hera.fbstatic.cn/471157975234560.docx",
+        "https://hera.fbstatic.cn/471157976544256.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1051,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471158357523456",
+      "source_hash": "bfc926d3bc352c5c581c035881917e34431868c6fe26fae9241231214f4c9e4b",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "仁怀市人力资源和社会保障局关于仁怀市2026年市疾病预防控制中心（市卫生监督站）公开选调工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据《事业单位人事管理条例》等有关规定，仁怀市疾病预防控制中心（市卫生监督站，以下简称市疾病预防控制中心）拟面向本市公开选调工作人员，现将有关事项公告如下：\n一、公开选调原则\n一是坚持空编补员、工作需要的原则；二是坚持促进工作、单位稳定的原则；三是坚持公开、平等、竞争、择优的原则。\n二、选调计划\n本次市疾病预防控制中心公开选调工作人员7名，具体岗位信息见《仁怀市2026年市疾病预防控制中心公开选调工作人员岗位表》。\n三、选调条件\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n2.具有良好的业务素质，品行端正，实绩突出，群众公认。具有正常履行职责的身体条件和心理素质。符合选调岗位要求的资格条件，以及法律法规规定的其他条件。\n3.仁怀市全额事业单位编制内人员（工勤人员除外），截止2026年9月30日工作满3年及以上。\n4.近3年年度考核没有基本合格及以下等次和不确定等（档）次（试用期不确定等〈档〉次除外）。\n5.近三年来无违纪、违法、经商办企、失征信行为记录。\n6.涉嫌违纪、违法正在被立案调查的，以及受处分或组织处",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-16 00:58:28",
+      "updated_at": "2026-12-16 00:58:28",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471158359013376.xlsx",
+        "https://hera.fbstatic.cn/471158360585216.xlsx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1050,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471159449352192",
+      "source_hash": "df1b3c807967d5b0272f5577bc6aeaba8676227e6a04aa781c25b849ddf4baea",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "关于公开选调潮阳区教师发展中心学科教研员(第三批)的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为贯彻落实《教育部关于加强和改进新时代基础教育教研工作的意见》（教基〔2019〕14号）和《广东省人民政府关于印发广东省推动基础教育高质量发展行动方案的通知》（粤府〔2021〕55号）精神，充实汕头市潮阳区教师发展中心教研队伍，优化教研队伍结构，进一步提升我区教研水平，更好地服务潮阳教育高质量发展，经研究，决定公开选调学科教研员（第三批）6名，具体事项公告如下：\n一、选调范围、岗位和岗位薪酬相关待遇\n(一）选调范围：面向全区教育系统在编在岗教师。\n（二）选调岗位：中学体育、初中语文、初中数学、初中英语、小学数学、学前教育教研员各1人，共6人（见附件1）。\n（三）岗位薪酬和相关待遇：聘用人员工资福利待遇按事业单位有关规定执行。\n二、选调条件\n（一）基本条件\n1.具有中华人民共和国国籍。遵纪守法、品行端正、诚实守信、身心健康。具有良好的政治素养，忠诚并热爱党的教育事业。具有较强的团队合作精神，强烈的事业心和责任感。\n2.具有扎实的教育教学理论功底，熟悉本学科课程标准、课程体系、教材教法等，具有指导组织学科教学、开展教育科研的能力，在任职区域具有一定影响力。\n3.近三年年度考核为合格以上等次",
+      "apply_start": "2026-12-25",
+      "apply_end": "2026-12-31",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-25",
+        "apply_end": "2026-12-31",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-16 00:58:26",
+      "updated_at": "2026-12-16 00:58:26",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471159450842112.doc",
+        "https://hera.fbstatic.cn/471159452151808.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1049,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471134260460544",
@@ -15657,99 +15757,6 @@
         "https://hera.fbstatic.cn/468960766792705.pdf",
         "https://hera.fbstatic.cn/468960767843328.xlsx"
       ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 552,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468962077593600",
-      "source_hash": "518dc40a9e3ad79feaec9e3f7b9a67ce1c773b7f9fa382524fabef455b942015",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "上海市2027年选调生招考启动，金山区招15名！",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步拓宽优秀年轻干部来源渠道，加强高素质专业化干部队伍建设，上海市现面向国内部分高校选调2027年度应届优秀大学毕业生，金山区招15名。具体如下：\n1\n招录职位\n2\n报名方式及相关事项\n1.报名条件\n符合上海市2027年度选调应届优秀大学毕业生公告中的国内高校范围和基本条件（详见https://shacs.gov.cn/），且所学专业及学历等符合金山区招录职位要求。\n咨询电话：021-57921692。\n2.网上报名\n请于即日起至9月24日12:00，登录上海市选调生招考平台报名（网址：https://shacs.gov.cn/Link/2027026xd.htm）。\n3.高校审核信息与综合比选\n报考者填写报名信息并经所在高校审核后，市委组织部和区委组织部按照选调生选拔标准要求进行综合比选，通过的报考者获得笔试资格。\n4.笔试、面试、体检、考察与公示\n笔试结束后，进行面试、体检、考察与公示等程序，具体事宜另行通知。\n5.录用管理\n公示无异议的选调生人选，将统一办理公务员录用手续，一般于2027年7月报到，并协助办理户籍迁移和人才公寓入住等手续。\n3\n一览金山\n近年来，金山区深化落实",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:20",
-      "updated_at": "2026-09-16 11:08:20",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 551,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468962817101824",
-      "source_hash": "71108d63ce96d51a0860d7fb4dbb8d2dc6b72e61f02af0c6b21ef519fbaeb69b",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "遵义市2026年市直事业单位公开选调工作人员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据《事业单位人事管理条例》等有关规定，市直有关事业单位拟面向全市公开选调工作人员，现将有关事项公告如下：\n一、选调计划、范围和条件\n（一）选调计划\n本次市直事业单位共计划公开选调工作人员128名，具体岗位信息见《遵义市2026年市直事业单位公开选调工作人员岗位表》（附件1，以下简称《岗位表》），如需咨询，可与选调单位联系。\n（二）选调范围\n1.遵义市及以下机关已进行公务员（参照管理）登记符合岗位条件，并自愿放弃公务员（参照管理）身份的人员。\n2.遵义市及以下事业单位符合岗位条件的人员（不含工勤人员）。\n（三）选调条件\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n2.具有良好的业务素质，品行端正、实绩突出、群众公认；\n3.在遵义市及以下机关事业单位工作满3年；\n4.近3年年度考核没有基本称职（合格）及以下等次和不确定等（档）次（试用期不确定等<档>次除外）；\n5.年龄在40周岁以下（1985年9月14日及以后出生），选调岗位对年龄有特别要求的以《岗位表》中明确为准；\n6.具有正常履行职责的身体条件和心理素质；",
-      "apply_start": "2026-09-14",
-      "apply_end": "2026-09-18",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-14",
-        "apply_end": "2026-09-18",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:19",
-      "updated_at": "2026-09-16 11:08:19",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/468962818595840.xlsx",
-        "https://hera.fbstatic.cn/468962819905536.docx"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 550,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/468972596385792",
-      "source_hash": "32217bd5ed31c2b95c07531e153527a6b5346fbef4c0cfb7c94dd6e016a08a2a",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "湖北省面向同济大学定向选调（选聘）2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步加强湖北省干部队伍优质源头建设，储备一批适应支点建设需要的高素质专业化年轻干部人才，根据有关政策规定，现将面向同济大学定向选调（选聘）2027届优秀大学毕业生有关事项公告如下。\n一、选调（选聘）对象\n同济大学2027届全日制大学本科及以上学历优秀毕业生。\n定向培养、委托培养毕业生，独立学院毕业生，毕业后申请第二学士学位的毕业生，以及通过高等学历继续教育、专升本、职业技能高考等方式取得学历的毕业生，不列入选调（选聘）范围。\n二、选调（选聘）条件\n1.具有中华人民共和国国籍，且无国（境）外永久居留权。\n2.认真学习贯彻习近平新时代中国特色社会主义思想，具有良好的政治素养和家国情怀，作风朴实，品行端正，诚实守信，服从组织安排。\n3.中共党员（含中共预备党员），或高等教育就读期间具有学生干部经历，或获得过校级及以上表彰奖励。\n4.学习成绩优良，能于2027年1月1日至7月31日期间取得相应学历学位证书（研究生学历报考者证书取得时间可放宽至2027年12月31日，且须持有全日制本科毕业证书及学位证书）。\n5.具有一定的社会实践能力、组织协调能力、人际沟通能力、语言文字表达能力。\n6.大学",
-      "apply_start": "2027-12-31",
-      "apply_end": "2027-12-31",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2027-12-31",
-        "apply_end": "2027-12-31",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-16 11:08:18",
-      "updated_at": "2026-09-16 11:08:18",
-      "is_active": 1,
-      "attachment_urls": [],
       "position_count": 0,
       "positions": []
     }
