@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18 01:34:01",
+  "updated_at": "2026-12-18 08:12:39",
   "stats": {
-    "total": 1059,
+    "total": 1060,
     "by_type": {
-      "省考": 1059
+      "省考": 1060
     },
     "by_province": {
-      "全国": 998,
+      "全国": 999,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,38 @@
     }
   },
   "notices": [
+    {
+      "id": 1060,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471219945893888",
+      "source_hash": "7471a02ba40e2ffb980d7f16f25a98ef8698ee9ac1488d3135e26c060c4cf807",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "大连育明科技高级中学选聘学科教师的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "经大连市人民政府批准，新建大连育明科技高级中学，为大连市教育局所属公办全日制普通高中，拟于2027年9月投入使用。\n根据《大连市事业单位选聘人员和行政机关补充工勤技能人员实施办法》的相关规定，现发布大连育明科技高级中学选聘学科教师公告。\n一、选聘范围\n大连市域外具有公办高中学校教育工作经历的事业编制人员。\n二、选聘学科岗位\n本次选聘15个学科教师岗位。分别为：语文教师2人，数学教师2人，英语教师2人，物理教师2人，化学教师2人，生物教师1人，历史教师1人，地理教师1人，政治教师1人，信息技术教师1人（指导机器人竞赛），共计15人。\n三、选聘资格条件\n（一）基本条件\n（1）政治素质好，品行端正，坚持原则，公道正派，作风优良，廉洁自律，责任心强，热爱工作，有吃苦奉献精神。\n（2）近三年年度考核均为合格（称职）及以上等次。\n（3）身心健康，具有正常履行职责的身体条件和心理素质。\n（4）无任何违反教师职业道德行为。\n（5）具备法律法规规定的其他条件。\n（二）岗位条件\n（1）具有本科及以上学历、学士及以上学位。\n（2）具有高级中学及以上相关学科教师资格证。\n（3）具有中小学一级教师及以上专业技术",
+      "apply_start": "2026-12-18",
+      "apply_end": "2026-12-28",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-18",
+        "apply_end": "2026-12-28",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-18 07:56:05",
+      "updated_at": "2026-12-18 07:56:05",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471219947387904.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1059,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471203680385025",
@@ -15737,39 +15769,6 @@
       "updated_at": "2026-09-17 16:32:43",
       "is_active": 1,
       "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 560,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469138025240576",
-      "source_hash": "0ba6c4f86e0882caef099a87d96eb2b3f9e10fc99cd302de506e93dc6069517a",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年新宁县精神卫生中心公开选调卫生专业技术人员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "按照上级部署及我县精神卫生工作需要，经县委、县人民政府批准，拟在新宁县卫生健康系统所属公立事业单位在编在岗人员中公开选调卫生专业技术人员6名。整个公开选调工作按照发布公告、现场报名、资格审查、考试、考察、公示、办理聘用手续等程序进行。相关公开招聘信息请登录新宁县人民政府（www.xinning.gov.cn）查询。\n一、选调原则\n（一）坚持德才兼备、以德为先的用人标准；\n（二）坚持公开、平等、竞争、择优的原则；\n（三）坚持工作需要、人岗相适，注重综合能力和专业知识相结合。\n二、选调岗位和计划\n本次公开选调计划人数6名，具体岗位要求见附件1。\n三、选调范围\n新宁县卫生健康系统所属事业单位在编在岗专技岗位或管理岗位人员。\n四、选调条件\n（一）基本资格\n1.具有中华人民共和国国籍，遵守中华人民共和国宪法和法律，具有良好的品行和职业道德；\n2.具备选调岗位所需的专业技能及其他条件；\n3.具有适应岗位要求的身体条件；\n4.报考人员工作年限符合岗位要求，并经所在单位同意；\n5.近3年年度考核合格及以上；\n6.符合岗位年龄要求；\n7.符合岗位学历要求。\n（二）有下列情形之一的人员，不得参加报名\n1.",
-      "apply_start": "2026-09-23",
-      "apply_end": "2026-09-24",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-23",
-        "apply_end": "2026-09-24",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-17 11:18:08",
-      "updated_at": "2026-09-17 11:18:08",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469138029353985.docx",
-        "https://hera.fbstatic.cn/469141864517632.docx"
-      ],
       "position_count": 0,
       "positions": []
     }
