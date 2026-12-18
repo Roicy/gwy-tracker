@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18 08:12:39",
+  "updated_at": "2026-12-18 15:07:29",
   "stats": {
-    "total": 1060,
+    "total": 1061,
     "by_type": {
-      "省考": 1060
+      "省考": 1061
     },
     "by_province": {
-      "全国": 999,
+      "全国": 1000,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -15,6 +15,43 @@
     }
   },
   "notices": [
+    {
+      "id": 1061,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/463858519001088",
+      "source_hash": "b66b6444459e2222390f194f7ffbae5d1871d62701c1f2682807bd6cf16490ab",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "新疆生产建设兵团2026年度考试录用公务员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据公务员法和《公务员录用规定》等法律法规，新疆生产建设兵团（以下简称兵团）公务员局决定组织实施2026年度考试录用一级主任科员及以下相当层次职级公务员工作。现将有关事项公告如下：\n一、报考条件\n（一）具有中华人民共和国国籍；\n免费报考咨询 考情随时掌握 尽在粉笔\n（二）18周岁以上、38周岁以下（1987年1月至2008年1月期间出生），除对年龄有特殊要求的职位外，2026年应届硕士、博士研究生报考的，放宽到43周岁以下（1982年1月以后出生）；\n免费报考咨询 考情随时掌握 尽在粉笔\n（三）拥护中华人民共和国宪法，拥护中国共产党领导和社会主义制度；\n免费报考咨询 考情随时掌握 尽在粉笔\n（四）具有良好的政治素质和道德品行；\n免费报考咨询 考情随时掌握 尽在粉笔\n（五）具有正常履行职责的身体条件和心理素质；\n免费报考咨询 考情随时掌握 尽在粉笔\n（六）具有符合职位要求的工作能力；\n免费报考咨询 考情随时掌握 尽在粉笔\n（七）具有大学专科以上文化程度；\n免费报考咨询 考情随时掌握 尽在粉笔\n（八）具备拟任职位所要求的其他资格条件；\n免费报考咨询 考情随时掌握 尽在粉笔\n（九）法律、法规",
+      "apply_start": "2026-01-30",
+      "apply_end": "2026-02-06",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-01-30",
+        "apply_end": "2026-02-06",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-18 14:52:07",
+      "updated_at": "2026-12-18 14:52:07",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/463858519708672.xlsx",
+        "https://hera.fbstatic.cn/463858520231936.doc",
+        "https://hera.fbstatic.cn/463858520755200.doc",
+        "https://hera.fbstatic.cn/463858521278464.docx",
+        "https://hera.fbstatic.cn/463858522067968.docx",
+        "https://hera.fbstatic.cn/463858522591232.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1060,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471219945893888",
@@ -15737,36 +15774,6 @@
       "tags": [],
       "first_seen_at": "2026-09-18 03:51:09",
       "updated_at": "2026-09-18 03:51:09",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 561,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "5745676de2d3a7938248c4ef5fb48b6b52f581807f463767387678cc1b63efad",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招740462人146239职位收录20064考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-17 16:32:43",
-      "updated_at": "2026-09-17 16:32:43",
       "is_active": 1,
       "attachment_urls": [],
       "position_count": 0,
