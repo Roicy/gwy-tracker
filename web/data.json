@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 23:31:25",
+  "updated_at": "2026-12-21 05:12:41",
   "stats": {
-    "total": 1062,
+    "total": 1063,
     "by_type": {
-      "省考": 1062
+      "省考": 1063
     },
     "by_province": {
       "全国": 1001,
@@ -11,10 +11,122 @@
       "广东": 19,
       "湖北": 6,
       "河南": 5,
-      "宁夏": 2
+      "宁夏": 2,
+      "海南": 1
     }
   },
   "notices": [
+    {
+      "id": 1063,
+      "source_url": "https://www.sport.gov.cn/kjs/n23837299/c30243049/content.html",
+      "source_hash": "cd64170381d3e35aa2721c89429b4f08f42d2df76e38d2051cf5d10caa8a5934",
+      "province": "海南",
+      "exam_type": "省考",
+      "title": "体育总局办公厅关于发布《2027年体育单招考生指南》的通告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "国家体育总局科教司\n无障碍浏览\n网站导航\n公务员邮箱\n国家体育总局科教司\n搜索\n首 页\n通知公告\n规范性文件\n反兴奋剂\n体育科技\n文化教育\n体育科普\n体育招生\n当前位置：\r\n\r\n    首页\r\n    >    体育招生\r\n > 正文\n体育总局办公厅关于发布《2027年体育单招考生指南》的通告\n发布时间：\n2026-12-16\n来源：科教司\n字体：\n大\n中\n小\n体科字〔2026〕187号\n体育总局办公厅关于发布\n《2027年体育单招考生指南》的通告\n普通高等学校运动训练、武术与民族传统体育专业招生（简称体育单招）属于高校特殊类型考试招生，是普通高等学校招生工作的一部分。为确保广大考生充分理解体育单招管理办法，明确注册报名、考试、录取等各环节工作流程和要求，现发布《2027年体育单招考生指南》，请广大考生认真学习，按照有关要求参加考试。\n2027年体育单招报名使用的手机端应用程序及注册报名时间较往年有所调整，请各位考生予以高度重视，按时完成注册报名，避免因错过注册报名时间影响考试，具体如下：\n报名地址：中国运动文化教育网（www.ydyeducation.com）或“体育单招APP”中“",
+      "apply_start": "2026-12-25",
+      "apply_end": "2027-02-01",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-25",
+        "apply_end": "2027-02-01",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-21 05:04:04",
+      "updated_at": "2026-12-21 05:04:04",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://www.sport.gov.cn/kjs/n23837299/c30243049/part/30243059.pdf"
+      ],
+      "position_count": 6,
+      "positions": [
+        {
+          "id": 108,
+          "notice_id": 1063,
+          "position_code": null,
+          "position_name": null,
+          "dept_name": null,
+          "recruit_num": null,
+          "education": null,
+          "major": "上  午",
+          "experience": null,
+          "political_status": null,
+          "other_requirements": null
+        },
+        {
+          "id": 109,
+          "notice_id": 1063,
+          "position_code": null,
+          "position_name": null,
+          "dept_name": null,
+          "recruit_num": null,
+          "education": null,
+          "major": "14:00-15:30",
+          "experience": null,
+          "political_status": null,
+          "other_requirements": null
+        },
+        {
+          "id": 110,
+          "notice_id": 1063,
+          "position_code": null,
+          "position_name": null,
+          "dept_name": null,
+          "recruit_num": null,
+          "education": null,
+          "major": "下  午",
+          "experience": null,
+          "political_status": null,
+          "other_requirements": null
+        },
+        {
+          "id": 111,
+          "notice_id": 1063,
+          "position_code": null,
+          "position_name": null,
+          "dept_name": null,
+          "recruit_num": null,
+          "education": null,
+          "major": "9:00-10:30",
+          "experience": null,
+          "political_status": null,
+          "other_requirements": null
+        },
+        {
+          "id": 112,
+          "notice_id": 1063,
+          "position_code": null,
+          "position_name": null,
+          "dept_name": null,
+          "recruit_num": null,
+          "education": null,
+          "major": "数  学",
+          "experience": null,
+          "political_status": null,
+          "other_requirements": null
+        },
+        {
+          "id": 113,
+          "notice_id": 1063,
+          "position_code": null,
+          "position_name": null,
+          "dept_name": null,
+          "recruit_num": null,
+          "education": null,
+          "major": "英  语",
+          "experience": null,
+          "political_status": null,
+          "other_requirements": null
+        }
+      ]
+    },
     {
       "id": 1062,
       "source_url": "https://m.fenbi.com/page/exams-collection-detail/205",
@@ -15744,36 +15856,6 @@
       "tags": [],
       "first_seen_at": "2026-09-18 10:48:56",
       "updated_at": "2026-09-18 10:48:56",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 563,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/190",
-      "source_hash": "30b14c117c1edf8be505157fc751ce56e16215b0ab64d9da6fd910731f2b29d0",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26下事考公告合集共招24433人19639职位收录16考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-18 03:51:10",
-      "updated_at": "2026-09-18 03:51:10",
       "is_active": 1,
       "attachment_urls": [],
       "position_count": 0,
