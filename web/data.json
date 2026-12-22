@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22 03:26:00",
+  "updated_at": "2026-12-22 11:33:49",
   "stats": {
-    "total": 1066,
+    "total": 1067,
     "by_type": {
-      "省考": 1066
+      "省考": 1067
     },
     "by_province": {
-      "全国": 1004,
+      "全国": 1005,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,38 @@
     }
   },
   "notices": [
+    {
+      "id": 1067,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471315223444480",
+      "source_hash": "ca19b6c2ec76b21fffb0144cd6140c3a9612eac4b3a7163f65526dde1ee25670",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "本溪市溪湖区动物疫病预防控制中心面向溪湖区内公开选调事业单位工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "受政府委托，为进一步优化事业单位人才资源配置，拓宽选人用人渠道，充实我区动物疫病防控和检验检疫力量，保障畜产品质量安全和公共卫生安全，根据工作需要，本溪市溪湖区动物疫病预防控制中心拟面向溪湖区内公开选调在职事业编制人员八名。\n现将有关事项公告如下：\n一、选调检疫人员的原因\n从事动物检验检疫工作。我区新建的牛羊屠宰场拟投资1650万元，年屠宰牛1.5万头、羊16万只，批发鲜牛肉1.4万吨、鲜羊肉0.3万吨。按照《动物检疫管理办法》规定和省农业农村厅的相关要求，需要匹配与工作量相当的检疫人员，现有检疫人员无法满足新建屠宰场每日常态化驻场监管、高频次现场核查的工作要求，存在监管空档与安全隐患。\n二、选调单位与岗位概况\n选调单位：本溪市溪湖区动物疫病预防控制中心\n选调岗位：动物检验检疫工作岗位\n岗位职责：承担动物及动物产品检疫、疫病监测报告、屠宰环节监管及档案管理等相关辅助性工作；按规定参加官方兽医资格培训、考核，经确认任命依法履职后，可享受官方兽医相关岗位补贴。该岗位为屠宰场夜间作业，工作时间为夜班，实行“上一休二”轮班制度。\n编制性质：全额拨款事业编制\n三、公开选调原则\n（一）坚持德才兼备",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-22 11:14:27",
+      "updated_at": "2026-12-22 11:14:27",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471316842887168.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1066,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471292519675905",
@@ -15976,39 +16008,6 @@
       "updated_at": "2026-09-18 20:40:14",
       "is_active": 1,
       "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 567,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469120282548224",
-      "source_hash": "de1b402c9efbf290b5aa74e7ebd08324c891bc9b0550debc0e78b8d87811d329",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "2026年常州市武进区卫健系统部分事业单位公开选调工作人员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "为进一步加强卫生人才队伍建设，促进人力资源优化配置，推动全区卫生事业单位人员的合理流动，经研究，武进区卫健系统部分事业单位公开选调事业编制人员3名。\n一、选调原则\n选调工作坚持公开公正、人岗相适、竞争择优的基本原则。\n二、选调岗位\n选调事业编制人员3名，具体岗位及条件见《2026年常州市武进区卫健系统部分事业单位公开选调工作人员岗位表》（附件1）。\n三、选调范围\n武进区各直属医疗卫生单位、各镇（街道）卫生院（医院、社区卫生服务中心）在编在岗工作人员。\n四、选调条件\n（一）具有良好政治思想素质，遵纪守法，爱岗敬业，无违法违纪记录，具备正常履行岗位职责的身体条件和选调岗位规定的具体资格条件(详见岗位表)；\n（二）近2年年度考核结果为合格及以上等次；\n具有下列情形之一的，不得参加选调：正在接受有关部门审查尚未作出结论的；受处分尚未解除的；未满规定服务年限或有其他限制性规定的；具有应当实行回避的情形；法律、法规规定的其他情形。\n五、选调程序\n（一）报名和资格审核\n1、本次选调采用现场报名方式。\n报名时间：2026年9月23日—9月24日(上午9：00—11：30；下午13：30—16：00）\n",
-      "apply_start": "2026-09-23",
-      "apply_end": "2026-09-24",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-23",
-        "apply_end": "2026-09-24",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-18 16:06:23",
-      "updated_at": "2026-09-18 16:06:23",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469120284824576.xls",
-        "https://hera.fbstatic.cn/469120286920704.docx"
-      ],
       "position_count": 0,
       "positions": []
     }
