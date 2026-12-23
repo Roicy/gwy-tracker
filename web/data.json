@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23 05:52:24",
+  "updated_at": "2026-12-23 13:44:00",
   "stats": {
-    "total": 1068,
+    "total": 1071,
     "by_type": {
-      "省考": 1068
+      "省考": 1071
     },
     "by_province": {
-      "全国": 1006,
+      "全国": 1009,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,110 @@
     }
   },
   "notices": [
+    {
+      "id": 1071,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471314723535872",
+      "source_hash": "724c84224dc64b6cf35fe1396bd1f62e27bbc76310925805f65b5606132f7c68",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "海南天涯人力资源管理服务有限公司昌江分公司招聘11名工作人员派驻肉联厂公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "因工作需要，海南天涯人力资源管理服务有限公司昌江分公司（简称天涯人力公司）现面向社会公开招聘11名工作人员派驻至昌江乌烈羊牧业发展有限公司工作。现将有关事项公告如下：\n一、派驻公司信息简介：\n昌江乌烈羊牧业发展有限公司是由县属国有平台参股、村集体经济组织共同出资设立的乡村振兴特色企业，是昌江乌烈黑山羊特色畜牧产业发展核心运营主体和产业落地平台。公司立足昌江乡村振兴发展定位，围绕县委县政府打造乌烈羊全产业链特色富民产业发展战略，承担乌烈黑山羊全产业链投资建设运营核心功能，致力于打造集育种、养殖、屠宰加工、牧草种植、饲料加工、产销一体化的专业化畜牧运营企业，为昌江畜牧产业升级、村集体增收、农户致富和乡村振兴事业提供坚实支撑。\n二、招聘岗位及人数\n《海南天涯人力资源管理服务有限公司昌江分公司招聘肉联厂工作人员岗位表》（附件1）。\n三、招聘条件\n1.遵守中华人民共和国宪法和国家法律、法规，无任何违法违纪行为和不良记录；\n2.政治素质良好，拥护中国共产党的路线、方针和政策；\n3.具有良好的职业道德和履职记录；\n4.不限户籍，年龄及其他报考条件详见《海南天涯人力资源管理服务有限公司昌江分公司招聘肉",
+      "apply_start": "2026-12-22",
+      "apply_end": "2026-12-24",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-22",
+        "apply_end": "2026-12-24",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-23 13:28:20",
+      "updated_at": "2026-12-23 13:28:20",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471314725287936.xlsx",
+        "https://hera.fbstatic.cn/471314726859776.xlsx",
+        "https://hera.fbstatic.cn/471314728431616.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1070,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471337800855552",
+      "source_hash": "5c4048d7ad8c708209773c5a3f73766d9d1867fc2e741f4664fe135c1c8db95c",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年江苏省纪委监委派驻省属高校纪检监察组公开选聘公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "派驻省属高校纪检监察组由江苏省纪委监委直接领导、统一管理，依据党章党规、宪法和监察法等法律，根据省纪委监委授权，履行党的纪律检查和国家监察两项职责。近年来派驻纪检监察组充分发挥“派”的权威和“驻”的优势，积极推动高校党委落实全面从严治党主体责任，持续夯实立德树人根基，为推进高等教育事业高质量发展提供坚强保障。\n根据有关规定，派驻纪检监察组工作人员由省纪委监委会同高校党委管理，身份为全额拨款事业编制，与驻在高校签订事业单位聘用合同，薪酬按照驻在高校相同级别人员标准核定。为深入贯彻落实纪检监察工作“三化”建设部署要求，持续选优配强派驻纪检监察组人员力量，根据《事业单位人事管理条例》以及事业单位工作人员交流政策规定，省纪委监委将会同驻在高校组织实施2026年派驻省属高校纪检监察组公开选聘工作。现将有关事项公告如下。\n一、职位\n统一设置“派驻省属高校纪检监察组审查调查职位”1个、计划选聘8人，选聘后统筹分配到派驻南京中医药大学、南京邮电大学、南京林业大学、南京财经大学、南京信息工程大学、南京工程学院、江苏开放大学、南京工业职业技术大学纪检监察组。\n二、范围和条件\n1.选聘范围\n面向江苏省内公开",
+      "apply_start": "2026-12-23",
+      "apply_end": "2027-01-06",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-23",
+        "apply_end": "2027-01-06",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-23 13:28:18",
+      "updated_at": "2026-12-23 13:28:18",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1069,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/463842505148416",
+      "source_hash": "802971db701edb9acd5eb501e1235ee20af0b7358d393b7acc04e8addd2da619",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "陕西省2026年统一考试录用公务员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据公务员法和《公务员录用规定》等法律法规，陕西省公务员局将组织实施全省2026年统一考试录用公务员（含参照公务员法管理单位工作人员，下同）工作。现将有关事项公告如下：\n一、报考条件\n（一）报考的基本条件\n免费报考咨询 考情随时掌握 尽在粉笔\n1.具有中华人民共和国国籍。\n免费报考咨询 考情随时掌握 尽在粉笔\n2.年龄为18周岁以上、38周岁以下（1987年2月至2008年2月期间出生），对于2026年应届硕士、博士研究生，放宽到43周岁以下（1982年2月以后出生）。\n免费报考咨询 考情随时掌握 尽在粉笔\n3.拥护中华人民共和国宪法，拥护中国共产党领导和社会主义制度。\n免费报考咨询 考情随时掌握 尽在粉笔\n4.具有良好的政治素质和道德品行。\n免费报考咨询 考情随时掌握 尽在粉笔\n5.具有正常履行职责的身体条件和心理素质。其中，报考人民警察职位须符合录用人民警察体能测评标准和体检特殊标准。\n免费报考咨询 考情随时掌握 尽在粉笔\n6.具有国家教育行政主管部门认可的大学专科及以上文化程度。\n免费报考咨询 考情随时掌握 尽在粉笔\n7.具有符合职位要求的工作能力，满足职位资格条件。\n免费报考咨",
+      "apply_start": "2026-02-01",
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-02-01",
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-23 13:28:16",
+      "updated_at": "2026-12-23 13:28:16",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/463842506118144.doc",
+        "https://hera.fbstatic.cn/463842990033920.doc",
+        "https://hera.fbstatic.cn/463842999732224.doc",
+        "https://hera.fbstatic.cn/463843005239296.doc",
+        "https://hera.fbstatic.cn/463843010481152.doc",
+        "https://hera.fbstatic.cn/463843015199744.doc",
+        "https://hera.fbstatic.cn/463843019393024.doc",
+        "https://hera.fbstatic.cn/463843023587328.doc",
+        "https://hera.fbstatic.cn/463843187166208.xlsx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1068,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471320203653120",
@@ -15923,96 +16027,6 @@
           "other_requirements": null
         }
       ]
-    },
-    {
-      "id": 571,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "f8e08bfd40dadf35ba0b31353e2a8d07a29a3b845e410b8a36e68f562dd4f740",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招752589人147387职位收录20233考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-19 10:35:13",
-      "updated_at": "2026-09-19 10:35:13",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 570,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/190",
-      "source_hash": "58fd518dc6d88e7f352af0e5e651014cc006abd0ca31388f38eb3571e0ae22a8",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26下事考公告合集共招29222人23708职位收录17考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-19 03:47:57",
-      "updated_at": "2026-09-19 03:47:57",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 569,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "b431a01dcf0971fa038ac0b13d910643a90a815203280b3b98b342d715030455",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招752486人147260职位收录20206考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-19 03:47:55",
-      "updated_at": "2026-09-19 03:47:55",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
     }
   ]
 }
