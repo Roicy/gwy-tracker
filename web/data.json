@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25 02:35:14",
+  "updated_at": "2026-12-25 10:21:45",
   "stats": {
-    "total": 1078,
+    "total": 1079,
     "by_type": {
-      "省考": 1078
+      "省考": 1079
     },
     "by_province": {
-      "全国": 1016,
+      "全国": 1017,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,40 @@
     }
   },
   "notices": [
+    {
+      "id": 1079,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471384624231425",
+      "source_hash": "6e714e999ddf9c8266f13c3e29ebed6e29b91251e11aa7eaab3d7fa3843a4c82",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "盐亭县2026年面向全县公开考调公务员（参照管理人员）的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为拓宽选人用人视野和优化干部队伍结构，根据公务员法及相关政策法规，盐亭县拟面向全县考调公务员（参照管理人员），现将有关事项公告如下。\n一、考调名额及职位\n本次面向全县公开考调公务员（参照管理人员）14名。具体职位信息和要求详见附件《盐亭县2026年面向全县公开考调公务员（参照管理人员）职位表》。\n二、考调范围\n县内符合考试转任条件，已进行公务员登记（参照管理人员登记）且在编在岗的公务员（参照管理人员)。\n三、考调条件\n报名人员应具备下列资格条件：\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n2.具有良好的职业道德和较高的业务素质，品行端正，实绩突出，群众公认。\n3.应当在本级机关工作2年以上，且在本机关工作1年以上。\n4.近3年年度考核没有基本称职以下等次。\n5.具有公开考调职位要求的工作能力和任职经历。\n6.具有正常履职的身体条件和心理素质。\n7.满足具体考调职位要求的条件和资格。\n8.满足乡镇最低服务年限，符合《盐亭县行政事业单位人员流（调）动办法》相关要求。\n9.符合法律法规规定和职位要求的其他资格条件",
+      "apply_start": "2026-12-28",
+      "apply_end": "2026-12-31",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-28",
+        "apply_end": "2026-12-31",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-25 10:05:00",
+      "updated_at": "2026-12-25 10:05:00",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471384625721344.xlsx",
+        "https://hera.fbstatic.cn/471384627035136.doc",
+        "https://hera.fbstatic.cn/471384628344832.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1078,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471362058876928",
@@ -15991,40 +16025,6 @@
         "https://hera.fbstatic.cn/469208928293889.xlsx",
         "https://hera.fbstatic.cn/469208929603584.xlsx",
         "https://hera.fbstatic.cn/469208930917376.doc"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 579,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469208926279680",
-      "source_hash": "114d6241f907d8c1cc5973e4f852fd57b9160a6d5f0f9f92c1c0f2a17df9ca22",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "四川省面向吉林大学选调2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "四川省面向吉林大学\n选调2027届优秀大学毕业生公告\n根据中央组织部《关于进一步加强和改进选调生工作的意见》（组通字〔2018〕17号）、省委组织部《关于进一步加强和改进选调生工作的实施意见》（川组通〔2018〕54号），中共四川省委组织部将组织实施面向吉林大学选调2027届应届优秀大学毕业生工作。现将有关事项公告如下。\n一、选调范围\n（一）人员范围\n吉林大学2027年大学本科及以上学历学位应届毕业生，具体包括：\n1.全日制大学本科学历、学士学位应届毕业生。\n2.非定向就业的硕士研究生及以上学历学位应届毕业生。\n3.四川省定向培养的少数民族高层次骨干大学本科及以上学历学位应届毕业生（非在职）。\n全日制本科在吉林大学就读并取得相应学历学位的2027届非定向就业应届硕士研究生，或全日制本科、非定向就业硕士研究生在吉林大学就读并取得相应学历学位的2027届非定向就业应届博士研究生，也在人员范围内。\n（二）专业范围\n本科：材料类、机械类、法学类、交通运输类、旅游管理类、物流管理与工程类、工业设计、工业经济、工业工程、中国语言文学类、地质类、马克思主义理论类、电子信息类、计算机类、仪器类、自动化",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 10:56:40",
-      "updated_at": "2026-09-20 10:56:40",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469208928818176.xlsx",
-        "https://hera.fbstatic.cn/469208931438592.xlsx",
-        "https://hera.fbstatic.cn/469208933014528.doc"
       ],
       "position_count": 0,
       "positions": []
