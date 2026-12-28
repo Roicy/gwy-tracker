@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27 23:52:50",
+  "updated_at": "2026-12-28 05:59:54",
   "stats": {
-    "total": 1079,
+    "total": 1080,
     "by_type": {
-      "省考": 1079
+      "省考": 1080
     },
     "by_province": {
-      "全国": 1017,
+      "全国": 1018,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,40 @@
     }
   },
   "notices": [
+    {
+      "id": 1080,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471445380296704",
+      "source_hash": "c13f621575922f87dfb82bad3d89e0578420e0b976a5461f250982417729433f",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "徽县2026年度县直事业单位公开选调工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为补充全县事业单位工作人员力量，根据《事业单位人事管理条例》等有关规定，结合工作需要，决定在全县范围内为部分县直（所属）事业单位公开选调工作人员，现将有关事项公告如下。\n一、选调范围\n全县各乡镇、县直单位正式事业干部（不含卫生系统所属事业单位工作人员及省、市驻徽单位工作人员及担任实职的科级领导干部，教育系统教师仅限报考教育局下属事业单位岗位）。\n全县党政机关及参照公务员法管理事业单位中，已进行公务员（参公）登记且在编在岗的工作人员，自愿到事业单位工作的，可参加公开选调。\n二、选调单位及名额\n本次计划为县委办公室等16个县直部门所属事业单位选调工作人员30名。详见附件1。\n三、选调原则及条件\n（一）选调原则\n坚持党管干部。各乡镇党委、县直各单位党组（党委）要充分发挥推荐干部中的主体作用，综合考虑德才表现、工作实绩、群众公认度等因素，研究提出推荐人选，单位党组织未推荐的不得报名。\n注重关心关爱。对长期扎根在基层一线、踏实肯干，实绩突出的；聘任在九级管理岗位上，担任专业化管理的村党组织书记满一届的；夫妻双方均在乡镇工作满5年及以上的干部，在同等条件下优先推荐。\n突出择优导向。坚持德才兼备、以",
+      "apply_start": "2026-12-28",
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-28",
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-28 05:43:14",
+      "updated_at": "2026-12-28 05:43:14",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471445383100416.xls",
+        "https://hera.fbstatic.cn/471445384934400.doc",
+        "https://hera.fbstatic.cn/471445386506240.xls"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1079,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471384624231425",
@@ -15991,40 +16025,6 @@
         "https://hera.fbstatic.cn/469208209497088.xlsx",
         "https://hera.fbstatic.cn/469208211068928.xlsx",
         "https://hera.fbstatic.cn/469208213165056.doc"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 580,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469208926803970",
-      "source_hash": "767c6f03ffaa8be8e2cef8553bd8cc17053f4f194b9678650838108675f8ec36",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "四川省面向西北农林科技大学选调2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据中央组织部《关于进一步加强和改进选调生工作的意见》（组通字〔2018〕17号）、省委组织部《关于进一步加强和改进选调生工作的实施意见》（川组通〔2018〕54号），中共四川省委组织部将组织实施面向西北农林科技大学选调2027届应届优秀大学毕业生工作。现将有关事项公告如下。\n一、选调范围\n（一）人员范围\n西北农林科技大学2027年大学本科及以上学历学位应届毕业生，具体包括：\n1.全日制大学本科学历、学士学位应届毕业生。\n2.非定向就业的硕士研究生及以上学历学位应届毕业生。\n3.四川省定向培养的少数民族高层次骨干大学本科及以上学历学位应届毕业生（非在职）。\n全日制本科在西北农林科技大学就读并取得相应学历学位的2027届非定向就业应届硕士研究生，或全日制本科、非定向就业硕士研究生在西北农林科技大学就读并取得相应学历学位的2027届非定向就业应届博士研究生，也在人员范围内。\n（二）专业范围\n本科：植物保护、动物生产类、林学类。\n研究生：植物保护、畜牧（学）、林学、林业（上述专业对应的专业硕士，也在专业范围内）。\n以上专业名称均为一级或二级学科名称。\n省级“优秀青年马克思主义者培养工程”培养",
-      "apply_start": "2026-10-08",
-      "apply_end": "2027-01-01",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-10-08",
-        "apply_end": "2027-01-01",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 10:56:42",
-      "updated_at": "2026-09-20 10:56:42",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469208928293889.xlsx",
-        "https://hera.fbstatic.cn/469208929603584.xlsx",
-        "https://hera.fbstatic.cn/469208930917376.doc"
       ],
       "position_count": 0,
       "positions": []
