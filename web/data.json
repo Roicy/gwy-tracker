@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28 05:59:54",
+  "updated_at": "2026-12-28 16:17:35",
   "stats": {
-    "total": 1080,
+    "total": 1081,
     "by_type": {
-      "省考": 1080
+      "省考": 1081
     },
     "by_province": {
-      "全国": 1018,
+      "全国": 1019,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,40 @@
     }
   },
   "notices": [
+    {
+      "id": 1081,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471453580426240",
+      "source_hash": "292a775019106f23b74becee860a9bcdf5265fbdebade99447d0fd1262eca4bc",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "凉山州人民政府办公室2026年面向基层公开遴选公务员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "凉山州人民政府办公室\n2026年面向基层公开遴选公务员公告\n为进一步加强干部队伍建设，拓宽选人用人渠道，根据公务员法和《公务员转任规定》《公务员公开遴选办法》及《关于进一步规范公务员遴选工作的通知》等政策法规，凉山州人民政府办公室拟面向全州各县（市）公开遴选公务员。现将有关事项公告如下。\n一、遴选原则\n公开、平等、竞争、择优。\n二、遴选职位\n公开遴选职位为凉山州人民政府办公室三级主任科员以下职级职位公务员5名，详见《凉山州人民政府办公室2026年面向基层公开遴选公务员职位表》（附件1，以下统称《职位表》）。\n三、报名范围\n符合公开遴选条件的凉山州内各县（市）以下机关（单位）已进行公务员登记（含参照公务员法管理机关〈单位〉工作人员登记）且在编在岗的公务员（含参照公务员法管理机关〈单位〉的工作人员，下同）。中央机关、省级机关、州级机关设在凉山州内各县（市）以下的单位（包括垂直管理单位、派出单位等）中符合条件的也可报名。\n四、报名条件\n（一）报名人员应具备下列资格条件\n1.政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n2",
+      "apply_start": "2026-12-30",
+      "apply_end": "2027-01-06",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-30",
+        "apply_end": "2027-01-06",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-28 16:01:56",
+      "updated_at": "2026-12-28 16:01:56",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471453582178304.doc",
+        "https://hera.fbstatic.cn/471453583488000.doc",
+        "https://hera.fbstatic.cn/471453585059840.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1080,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471445380296704",
@@ -15994,40 +16028,6 @@
           "other_requirements": null
         }
       ]
-    },
-    {
-      "id": 581,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469208207740928",
-      "source_hash": "7658ddeb64e87238c5cdefd9c7d3b1a48987298682bdc4a9e952039db517b885",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "四川省面向中国农业大学选调2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据中央组织部《关于进一步加强和改进选调生工作的意见》（组通字〔2018〕17号）、省委组织部《关于进一步加强和改进选调生工作的实施意见》（川组通〔2018〕54号），中共四川省委组织部将组织实施面向中国农业大学选调2027届应届优秀大学毕业生工作。现将有关事项公告如下。\n一、选调范围\n（一）人员范围\n中国农业大学2027年大学本科及以上学历学位应届毕业生，具体包括：\n1.全日制大学本科学历、学士学位应届毕业生。\n2.非定向就业的硕士研究生及以上学历学位应届毕业生。\n3.四川省定向培养的少数民族高层次骨干大学本科及以上学历学位应届毕业生（非在职）。\n全日制本科在中国农业大学就读并取得相应学历学位的2027届非定向就业应届硕士研究生，或全日制本科、非定向就业硕士研究生在中国农业大学就读并取得相应学历学位的2027届非定向就业应届博士研究生，也在人员范围内。\n（二）专业范围\n本科：食品科学与工程类、自然保护与环境生态类、植物生产类、农业工程类、水利类、农业经济管理类、动物生产类、草学类、材料类、电子信息类、计算机类、机械类、仪器类、自动化类、能源动力类、电气类、化工与制药类、经济学类、财政",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 10:56:44",
-      "updated_at": "2026-09-20 10:56:44",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469208209497088.xlsx",
-        "https://hera.fbstatic.cn/469208211068928.xlsx",
-        "https://hera.fbstatic.cn/469208213165056.doc"
-      ],
-      "position_count": 0,
-      "positions": []
     }
   ]
 }
