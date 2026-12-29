@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29 08:16:20",
+  "updated_at": "2026-12-29 16:46:24",
   "stats": {
-    "total": 1086,
+    "total": 1087,
     "by_type": {
-      "省考": 1086
+      "省考": 1087
     },
     "by_province": {
-      "全国": 1024,
+      "全国": 1025,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,39 @@
     }
   },
   "notices": [
+    {
+      "id": 1087,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471474637403136",
+      "source_hash": "34625ec498cf49f7734830d09a070c82f8eac94f98a4893fa085f680eff439d1",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "南通市通州区法学会公开选聘工作人员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为进一步拓宽选人渠道，南通市通州区法学会面向全区公开选聘工作人员1名。根据《事业单位人事管理条例》《南通市事业单位工作人员流动办法（试行）》等有关规定，现将有关事项公告如下。\n一、选聘岗位\n选聘岗位及选聘资格条件详见《南通市通州区法学会公开选聘工作人员岗位简介表》（附件1）。\n二、选聘范围和条件\n（一）选聘范围\n全区事业单位中在编在岗的管理岗位、专业技术岗位人员。\n（二）资格条件\n1.报名人员应当具备下列资格条件：\n（1）具有良好的政治素质、专业素养，品行端正，实绩突出，群众公认；\n（2）具有大学本科及以上文化程度并取得相应学位；\n（3）年龄在38周岁以下（1987年12月以后出生）；\n（4）在现单位连续工作满3年，工作经历计算时间截至2026年12月；\n（5）年度考核均为合格及以上档次；\n（6）具有选聘岗位要求的其他相关条件；\n（7）具有正常履行职责的身体条件和心理素质；\n（8）符合有关回避规定要求。\n2.具有下列情形之一的，不得参加公开选聘：\n（1）被开除中国共产党党籍的；\n（2）被依法列为失信联合惩戒对象的；\n（3）涉嫌违纪违法正在接受有关专门机关审查尚未作出结论的；\n（4）受到",
+      "apply_start": "2027-01-04",
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2027-01-04",
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-29 16:26:18",
+      "updated_at": "2026-12-29 16:26:18",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471474638893056.doc",
+        "https://hera.fbstatic.cn/471474640468992.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1086,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471452074671104",
@@ -15968,36 +16001,6 @@
       "tags": [],
       "first_seen_at": "2026-09-21 04:01:14",
       "updated_at": "2026-09-21 04:01:14",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 587,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "cf15b2e9d4ee3a93c793270f176d85b985986bbb355ae1bc470402b197a85430",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招763706人148080职位收录20339考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 20:33:28",
-      "updated_at": "2026-09-20 20:33:28",
       "is_active": 1,
       "attachment_urls": [],
       "position_count": 0,
