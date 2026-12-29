@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29 01:09:42",
+  "updated_at": "2026-12-29 08:16:20",
   "stats": {
-    "total": 1081,
+    "total": 1086,
     "by_type": {
-      "省考": 1081
+      "省考": 1086
     },
     "by_province": {
-      "全国": 1019,
+      "全国": 1024,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,170 @@
     }
   },
   "notices": [
+    {
+      "id": 1086,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471452074671104",
+      "source_hash": "90373a75ae3ff2b0d1e2b18e099a3a0a58706d6514efff3a678e90ddaf62e3ef",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "2026年文兴镇村常职干部公开遴选公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为持续优化村干部队伍结构，充实村常职干部力量，实现组织振兴、人才振兴，服务和保障乡村振兴战略实施，根据《梓潼县遴选村常职干部实施办法(试行)》规定，坚持公开、公正、公平和竞争择优原则，决定遴选村常职干部1名。\n一、遴选岗位\n文兴镇照耀村常职干部1名。\n二、遴选条件\n报名人员应具备下列资格条件：\n1.文兴镇户籍或常住人口（任职所在村户籍优先），政治素质好，拥护中国共产党的领导，坚决贯彻执行党的路线方针政策，遵纪守法，热爱农村工作；\n2.身体健康，具有正常履职能力，事业心责任感强，作风扎实，善于做群众工作；\n3.年龄原则上35周岁及以下（1991年12月24日及以后出生）、学历大专及以上。对群众认可度高、带头发展致富能力强、财务经验丰富等优秀人才经镇党委集体研究后，年龄、学历可以放宽条件。\n有下列情形之一的，不得作为遴选对象：\n1.被依法剥夺政治权利的；\n2.受过刑事处罚的；\n3.涉黑涉恶涉“村霸”的，参加或组织非法、宗教活动的；\n4.受到党纪政务处分正在处分期的；\n5.有失信行为被法院纳入失信被执行人名单的；\n6.严重违反社会公德、家庭美德，损害公序良俗，群众反映口碑差的；\n7.不具备正",
+      "apply_start": "2026-12-25",
+      "apply_end": "2026-12-31",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-25",
+        "apply_end": "2026-12-31",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-29 07:59:13",
+      "updated_at": "2026-12-29 07:59:13",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471452076161024.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1085,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471470613494784",
+      "source_hash": "3e118751ba44714ef876e0645125379af3972e98fa3c1d59e41b98fc56e75dad",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "怀化市广播电视台、怀化日报社公开招聘及怀化市人民政府发展研究中心公开选调工作人员的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为进一步建设怀化高素质专业化事业单位干部人才队伍,根据《事业单位人事管理条例》(国务院令第652号)《关于进一步做好事业单位公开招聘工作的通知》(人社部发〔2024〕57号)《湖南省事业单位公开招聘人员办法》（湘人社规〔2025〕1号）和《关于进一步规范机关事业单位人员流动调配工作的意见》(湘组发〔2015〕26号)等相关文件要求,怀化市广播电视台、怀化日报社面向社会公开招聘，怀化市人民政府发展研究中心面向全市公开选调工作人员，现将相关事项公告如下:\n一、招聘及选调原则\n（一）坚持德才兼备、以德为先的用人标准；\n（二）坚持公开、平等、竞争、择优的原则；\n（三）坚持工作需要、人岗相适，注重综合能力和专业知识相结合。\n二、招聘岗位条件\n（一）基本条件\n1.具有中华人民共和国国籍;\n2.遵守中华人民共和国宪法和法律,拥护中国共产党领导和社会主义制度;\n3.具有良好的政治素质和道德品行;\n4.具备岗位所需的专业或者技能条件;\n5.适应岗位要求的身体条件和心理素质;\n6.岗位所需要的其他条件。\n（二）应聘人员有下列情形之一的，不得报名：\n1.曾因犯罪受过刑事处罚的人员;\n2.曾被开除中国共产党党",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-29 07:59:10",
+      "updated_at": "2026-12-29 07:59:10",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471470615246848.xlsx",
+        "https://hera.fbstatic.cn/471470616556544.docx",
+        "https://hera.fbstatic.cn/471470618128384.docx",
+        "https://hera.fbstatic.cn/471470619442176.xlsx",
+        "https://hera.fbstatic.cn/471470629140481.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1084,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471472941069313",
+      "source_hash": "5cc2eceb15d141cbfcbf64e1d84ea9106a905fce01d01f7b2be6c0a0b3878a67",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "福清市人民政府办公室公开选调公务员公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "为进一步优化我办干部队伍结构，拓宽优秀人才选拔渠道，推动“三服务”工作提质增效，经研究，决定面向全市各行政单位择优选调公务员2名。现将有关事项公告如下：\n一、选调岗位和报名范围\n（一）公务员岗位01\n1.选调人数：福清市人民政府办公室四级主任科员及以下1名，限男性；\n2.报名范围：面向福清市属机关、镇（街）在编在岗的四级主任科员及以下（含相当层次职级）公务员。\n（二）公务员岗位02\n1.选调人数：福清市人民政府办公室四级主任科员及以下1名，限女性；\n2.报名范围：面向福清市属机关、镇（街）在编在岗的四级主任科员及以下（含相当层次职级）公务员。\n报名资格审查合格人数与选调计划数一般应达到3:1比例，达不到规定比例，将视情况减少岗位选调计划数。\n二、选调资格条件\n（一）基本条件\n1.中共党员（含预备党员）或共青团员；\n2.年龄要求33周岁以下（即1993年12月以后出生），四级主任科员（含四级法官助理、四级检察官助理）或具有全日制硕士研究生及以上文化程度的年龄可放宽至35周岁以下（即1991年12月以后出生）；\n3.具有良好的政治、业务素质，品行端正；\n4.具有全日制大学本科及以上文化程度",
+      "apply_start": "2026-12-30",
+      "apply_end": "2026-01-06",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-30",
+        "apply_end": "2026-01-06",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-29 07:59:08",
+      "updated_at": "2026-12-29 07:59:08",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471472942559232.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1083,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471473489998848",
+      "source_hash": "12dacd0b636f64b7ee9cc8c0528715052d32dcbbdf3ef95efeec38212d5a7c43",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "西安交通大学科级干部选聘公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据工作需要，现面向校内公开选聘科级干部16名。岗位名称、岗位职责、任职条件及报名程序如下：\n一、岗位名称、岗位职责\n岗位1：数学与统计学院科研主管\n（1）协助学院领导全面负责学院日常科研管理、保密、国际交流与合作等相关工作，负责学院科研管理办公室的日常管理和工作协调；\n（2）担任院士秘书，负责院士日程与公务活动统筹、学术活动组织、科研项目管理、团队平台协调及对外联络等事务性工作；\n（3）负责学院各类科研平台的统筹管理及工作协调；\n（4）负责与学校相关职能部门的联系，落实学校下达的各项任务；\n（5）负责学院相关文件的制定、审核，完善相关业务工作流程；\n（6）完成领导交办的其他工作。\n岗位2：航空发动机学院组织员、办公室主任\n（1）协助学院党政领导负责学院基层党组织建设、党员发展、党员教育管理监督等工作；\n（2）负责学院办公室工作的综合协调与日常管理；\n（3）负责学院公文流转、综合性文稿起草及档案资料管理等工作；\n（4）负责学院财务日常管理，教职工薪酬发放、绩效考核核算等工作；\n（5）负责学院人才招聘、考核、奖惩、岗位聘任及晋升等日常事务工作；\n（6）负责对外联络与接待，统筹安排来访接待",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-29 07:59:06",
+      "updated_at": "2026-12-29 07:59:06",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471473492013056.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1082,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471473721734144",
+      "source_hash": "f5a64cd4ca094a16010f9794ff2e2f2101fce62c844b8fee1ef3dc51a759d9bb",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "中共阆中市委组织部关于阆中市2026年公开考调工作人员的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "一、考调名额及职位\n本次公开考调名额14名。具体职位及条件详见《阆中市2026年公开考调工作人员职位情况表》。\n二、考调对象\n符合考调条件、已进行公务员（含参公人员，下同）登记且在编在岗的公务员。具体条件、范围见职位表。\n三、基本条件\n（一）具有良好的政治素质和政策理论水平；\n（二）具有良好的业务素质，品行端正，实绩突出，群众公认；\n（三）具有2年及以上公务员工作经历；\n（四）近两年年度考核均为称职及以上等次，新录用公务员年度考核为不定等次的情况除外；\n（五）符合公开考调职位要求的资格条件；\n（六）具有正常履行职责的身体条件和心理素质；\n（七）符合法律法规规定的其他情形。\n年龄、工作经历年限、任职经历年限等计算时间均截至2026年12月31日。\n具有下列情形之一的，不得报考：\n（一）被开除中国共产党党籍的；\n（二）被依法列为失信联合惩戒对象的；\n（三）涉嫌违纪违法正在接受有关专门机关审查尚未作出结论的；\n（四）受到诫勉、组织处理或者党纪政务处分等影响期未满或者期满影响使用的；\n（五）按照有关规定，到乡镇机关、艰苦边远地区以及定向单位工作未满最低服务年限或者对转任有其他限制性规定的；\n（",
+      "apply_start": "2026-12-29",
+      "apply_end": "2026-01-08",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-29",
+        "apply_end": "2026-01-08",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-29 07:59:04",
+      "updated_at": "2026-12-29 07:59:04",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471473723224064.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1081,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471453580426240",
@@ -15838,196 +16002,6 @@
       "attachment_urls": [],
       "position_count": 0,
       "positions": []
-    },
-    {
-      "id": 586,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469212246070272",
-      "source_hash": "1c2f330854102281914c010ea5b4f10ebd9bb66e0bdedb2fe51b663c96b2c4e4",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "甘肃省面向武汉大学选调2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "【推荐表校内盖章流程】\n考生填写《甘肃省2027年选调应届优秀大学毕业生报名推荐登记表》纸质版（个人承诺处需手写签名）提交所在培养单位。各培养单位收齐材料后，对照公告要求进行审核，确定无误后，将报名信息及学院审核信息录入指定共享文档【腾讯文档】武汉大学2027甘肃省选调报名情况汇总表(https://docs.qq.com/sheet/DS2VQV3J4RnpsVU1X?tab=BB08J2)，待各培养单位完成初审（在共享文档里填写审核意见），再由就业中心审核。就业中心在共享文档中审核通过后，各学院查看到\"审核通过\"状态，再集中办理【院系党委公章】、【学校就业推荐章】，完成院系、就业部门推荐意见，各培养单位将学生推荐表和各单位报名汇总表统一交至就业中心，由就业中心收齐后统一至组织部盖章。各培养单位务必于10月15日前完成个人申请、学院初审、信息录入等电子资料准备，盖章后交至就业中心。中心到学校组织部盖章后预计10月中下旬将推荐表返至各考生。\n现就甘肃省2027年选调全日制应届优秀大学毕业生工作公告如下。\n一、选调范围和数量\n2027年计划选调应届优秀大学毕业生600名，其中定向选调30",
-      "apply_start": "2026-10-08",
-      "apply_end": null,
-      "written_exam": "2026-11-15",
-      "interview_start": null,
-      "recruit_count": 600,
-      "raw_fields": {
-        "apply_start": "2026-10-08",
-        "apply_end": null,
-        "written_exam": "2026-11-15",
-        "recruit_count": 600,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 15:44:57",
-      "updated_at": "2026-09-20 15:44:57",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469212247560192.doc",
-        "https://hera.fbstatic.cn/469212249136128.doc"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 585,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "1161b2c70b8d1ef6b7cdb764cfb750e7f00793f0921a6216a9f9a1b4b5ff01c6",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招763516人148066职位收录20335考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 15:44:56",
-      "updated_at": "2026-09-20 15:44:56",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 584,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469204496571392",
-      "source_hash": "b6917db60176ad908756c885c9118ac3dbcd7a17fd62e1fc87cac6b31fd5266c",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "四川省面向中国地质大学（北京）选调2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据中央组织部《关于进一步加强和改进选调生工作的意见》（组通字〔2018〕17号）、省委组织部《关于进一步加强和改进选调生工作的实施意见》（川组通〔2018〕54号），中共四川省委组织部将组织实施面向中国地质大学选调2027届应届优秀大学毕业生工作。现将有关事项公告如下。\n一、选调范围\n（一）人员范围\n中国地质大学2027年大学本科及以上学历学位应届毕业生，具体包括：\n1.全日制大学本科学历、学士学位应届毕业生。\n2.非定向就业的硕士研究生及以上学历学位应届毕业生。\n3.四川省定向培养的少数民族高层次骨干大学本科及以上学历学位应届毕业生（非在职）。\n全日制本科在中国地质大学就读并取得相应学历学位的2027届非定向就业应届硕士研究生，或全日制本科、非定向就业硕士研究生在中国地质大学就读并取得相应学历学位的2027届非定向就业应届博士研究生，也在人员范围内。\n（二）专业范围\n本科：地质学类、地质类、环境科学与工程类。\n研究生：地质学、地质资源与地质工程、地质工程、环境科学与工程、资源与环境（上述专业对应的专业硕士，也在专业范围内）。\n以上专业名称均为一级或二级学科名称。\n省级“优秀青年马克",
-      "apply_start": "2026-10-08",
-      "apply_end": "2027-01-01",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-10-08",
-        "apply_end": "2027-01-01",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 10:56:47",
-      "updated_at": "2026-09-20 10:56:47",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469204498323456.xlsx",
-        "https://hera.fbstatic.cn/469204499895296.xlsx",
-        "https://hera.fbstatic.cn/469204501467136.doc"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 583,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469205430849536",
-      "source_hash": "ffc0c5e038de7fc5236f74212bb008296d533a460983679a04ba426a72c176da",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "四川省面向中国海洋大学选调2027届优秀大学毕业生公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据中央组织部《关于进一步加强和改进选调生工作的意见》（组通字〔2018〕17号）、省委组织部《关于进一步加强和改进选调生工作的实施意见》（川组通〔2018〕54号），中共四川省委组织部将组织实施面向中国海洋大学选调2027届应届优秀大学毕业生工作。现将有关事项公告如下。\n一、选调范围\n（一）人员范围\n中国海洋大学2027年大学本科及以上学历学位应届毕业生，具体包括：\n1.全日制大学本科学历、学士学位应届毕业生。\n2.非定向就业的硕士研究生及以上学历学位应届毕业生。\n3.四川省定向培养的少数民族高层次骨干大学本科及以上学历学位应届毕业生（非在职）。\n全日制本科在中国海洋大学就读并取得相应学历学位的2027届非定向就业应届硕士研究生，或全日制本科、非定向就业硕士研究生在中国海洋大学就读并取得相应学历学位的2027届非定向就业应届博士研究生，也在人员范围内。\n（二）专业范围\n本科：水产类、计算机类、机械类、仪器类、自动化类、能源动力类、电气类、化工与制药类、食品科学与工程类、经济学类、财政学类、金融学类、经济与贸易类、城乡规划、人文地理与城乡规划、资源环境与城乡规划管理、环境科学与工程类、",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 10:56:46",
-      "updated_at": "2026-09-20 10:56:46",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469205432342528.xls",
-        "https://hera.fbstatic.cn/469205433652224.xls",
-        "https://hera.fbstatic.cn/469205435224064.doc"
-      ],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 582,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469207814787072",
-      "source_hash": "7e7e9da3660a30f1b5a8e381b7560c8168b6914c1d27068f9b963cb75907f160",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "绵阳市民政局下属事业单位公开选调工作人员公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据工作需要，绵阳市民政局下属事业单位拟公开选调工作人员2名，负责办公室文稿工作。现将有关事项公告如下。\n一、公开选调对象、范围及基本条件\n（一）对象和范围\n四川省范围内各级各类型事业单位在编在岗的管理岗人员和专业技术岗人员；各级党政群机关公务员、参照公务员法管理人员。\n（二）基本条件\n1.政治立场坚定，政治素质过硬，道德品行良好；\n2.近2年年度考核均为称职（合格）及以上等次，并符合《四川省事业单位工作人员流（调）动试行办法》等有关规定；\n3.具有较强的政策理论水平、专业素养和业务能力；\n4.身心健康，具有正常履行职责的身体条件和心理素质；\n5.符合法律、法规规定和职位要求的其他资格条件；\n6.具备本公告具体选调岗位要求的条件和资格（详见附件1《2026年绵阳市民政局下属事业单位公开选调工作人员岗位和条件一览表》，以下简称《岗位和条件要求一览表》）。报考人员本人有效毕业证所载学历和专业名称，应与拟报考岗位所要求的“学历”和“专业”两栏分别相符（报考人员本人有效学位证应与本人有效毕业证相匹配）。\n工作经历年限、最低服务年限、任职经历年限等的计算时间均截至报名开始的第一日（2026年9月",
-      "apply_start": "2026-09-21",
-      "apply_end": "2026-09-21",
-      "written_exam": "2026-10-07",
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-21",
-        "apply_end": "2026-09-21",
-        "written_exam": "2026-10-07",
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-20 10:56:45",
-      "updated_at": "2026-09-20 10:56:45",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469207817067521.docx"
-      ],
-      "position_count": 2,
-      "positions": [
-        {
-          "id": 98,
-          "notice_id": 582,
-          "position_code": "学位",
-          "position_name": null,
-          "dept_name": null,
-          "recruit_num": null,
-          "education": null,
-          "major": null,
-          "experience": null,
-          "political_status": null,
-          "other_requirements": null
-        },
-        {
-          "id": 99,
-          "notice_id": 582,
-          "position_code": "管理岗位",
-          "position_name": null,
-          "dept_name": null,
-          "recruit_num": null,
-          "education": null,
-          "major": null,
-          "experience": null,
-          "political_status": null,
-          "other_requirements": null
-        }
-      ]
     }
   ]
 }
