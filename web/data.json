@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31 08:08:27",
+  "updated_at": "2026-12-31 16:27:20",
   "stats": {
-    "total": 1096,
+    "total": 1099,
     "by_type": {
-      "省考": 1096
+      "省考": 1099
     },
     "by_province": {
-      "全国": 1034,
+      "全国": 1037,
       "吉林": 29,
       "广东": 19,
       "湖北": 6,
@@ -16,6 +16,103 @@
     }
   },
   "notices": [
+    {
+      "id": 1099,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471520167621632",
+      "source_hash": "898d2bab037d94166f90d1b7183b82d99f83da27ca1e963dd606e63fd9ef8aed",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "汶川县人力资源和社会保障局关于汶川县2026年公开选调事业单位工作人员的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "汶川县人力资源和社会保障局关于汶川县2026年公开选调事业单位工作人员的公告\n根据《阿坝州事业单位工作人员流（调）动实施细则（试行）》（阿州人社发〔2023〕4号）等政策法规和工作需要，汶川县人力资源和社会保障局决定开展汶川县事业单位公开选调人员工作，现将有关事项公告如下：\n一、选调岗位\n本次汶川县事业单位计划公开选调工作人员7名。具体岗位及条件等详见《汶川县2026年公开选调事业单位工作人员岗位和条件要求一览表》（以下简称《岗位和条件要求一览表》）。\n二、选调对象、范围和基本条件\n（一）选调对象和范围\n全省（除汶川县）各级党政群机关公务员、参照公务员法管理人员；全省（除汶川县）各级各类型事业单位在编在岗管理岗人员、专业技术岗人员。\n（二）选调条件\n1.政治立场坚定、政治素质过硬、道德品质良好。\n2.近三年年度考核均为称职（合格）及以上等次，并经所在单位、主管部门和同级组织、人社部门同意报考。\n3.具有较强的政策理论水平、专业素养和业务能力。\n4.身心健康，具有正常履行职责的身体条件和心理素质。\n5.具备本公告具体选调岗位要求的条件和资格（详见《岗位和条件要求一览表》）。\n相关资格、证",
+      "apply_start": null,
+      "apply_end": null,
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": null,
+        "apply_end": null,
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-31 16:10:44",
+      "updated_at": "2026-12-31 16:10:44",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471520169114625.xlsx",
+        "https://hera.fbstatic.cn/471520170423296.doc",
+        "https://hera.fbstatic.cn/471520171732993.docx"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1098,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471520167622656",
+      "source_hash": "dba4b95f58ef455696513ea2643bbb4e37769e6c5bd3d43c686a5ec53301641e",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "中共汶川县委组织部关于汶川县2026年公开考调公务员（参公人员）的公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "中共汶川县委组织部关于汶川县2026年公开考调公务员（参公人员）的公告\n根据公务员法和《公务员转任规定》《汶川县公务员转任实施细则（试行）》等相关规定和工作需要，中共汶川县委组织部决定开展汶川县2026年公开考调工作，现将有关事项公告如下。\n一、职位\n本次公开考调公务员（参照人员，下同）共2名，具体职位及报考条件详见《汶川县2026年公开考调公务员（参公人员）职位表》（以下统称《职位表》）。\n二、报名范围和条件\n1.报名范围\n符合考调条件的四川省内各级机关（单位）已进行公务员登记（参公登记）且在编在岗的公务员（参公人员）。\n2.报名条件\n（1）政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。\n（2）具有良好的业务素质，品行端正，实绩突出，群众公认。\n（3）近3年年度考核均为称职及以上等次，并经所在单位、主管部门和同级组织部门同意报考。\n（4）应当在本级机关工作2年以上，且在本机关工作1年以上。\n（5）具有本公告具体职位的条件和资格（详见附件1）。\n（6）符合职位要求的年龄（各职位具体年龄条件详见《职位表》）。\n（7）具",
+      "apply_start": "2027-01-11",
+      "apply_end": "2027-01-22",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2027-01-11",
+        "apply_end": "2027-01-22",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-31 16:10:42",
+      "updated_at": "2026-12-31 16:10:42",
+      "is_active": 1,
+      "attachment_urls": [
+        "https://hera.fbstatic.cn/471520169111552.xlsx",
+        "https://hera.fbstatic.cn/471520170424321.doc"
+      ],
+      "position_count": 0,
+      "positions": []
+    },
+    {
+      "id": 1097,
+      "source_url": "https://m.fenbi.com/page/exam-information-detail/471520832157696",
+      "source_hash": "ab9c3512da38fc111c43cb2b0316f27bb7f4bf17c33f1e0f11590405492ead0f",
+      "province": "全国",
+      "exam_type": "省考",
+      "title": "新疆医科大学系统外人才选聘公告",
+      "publish_dept": null,
+      "publish_date": null,
+      "content_summary": "根据《新疆医科大学系统外人才选聘实施办法（试行）》，现面向系统外事业单位在编工作人员和机关在编公务员选聘专业技术人才，充实至学校教学、科研等急需紧缺岗位。有关事项公告如下：\n一、应聘条件\n（一）基本条件\n1.政治立场坚定，拥护中国共产党的领导，遵守国家法律法规，维护民族团结，师德师风、医德医风良好；\n2.身心健康，具备履行岗位职责所需的身体和心理条件；\n3.具有药物制剂、药物分析等相关专业大学本科及以上学历；\n4.具有副高级及以上专业技术职称，具有科研院所、药品研发机构或制药企业相关工作经历；\n5.熟悉药物研发、药品质量研究及相关技术规范，具备独立开展科研项目、解决专业技术和质量研究问题的能力；\n6.年龄不超过45周岁。\n（二）有下列情形之一的，不得作为选聘人选\n1.工勤技能岗位人员；\n2.试用期、见习期或服务期未满的；\n3.干部人才档案有涂改造假，或者重要信息存在问题且未经核实的；\n4.近三年年度考核结果有确定为不合格档次或不称职等次的；\n5.涉嫌违纪违法正在接受组织审查且尚未作出结论的；\n6.受到诫勉、组织处理或者处分等影响期未满，或者期满影响使用的；\n7.不符合法律法规规定的其他",
+      "apply_start": "2026-12-31",
+      "apply_end": "2026-01-08",
+      "written_exam": null,
+      "interview_start": null,
+      "recruit_count": null,
+      "raw_fields": {
+        "apply_start": "2026-12-31",
+        "apply_end": "2026-01-08",
+        "written_exam": null,
+        "recruit_count": null,
+        "interview_start": null
+      },
+      "tags": [],
+      "first_seen_at": "2026-12-31 16:10:41",
+      "updated_at": "2026-12-31 16:10:41",
+      "is_active": 1,
+      "attachment_urls": [],
+      "position_count": 0,
+      "positions": []
+    },
     {
       "id": 1096,
       "source_url": "https://m.fenbi.com/page/exam-information-detail/471513328546817",
@@ -15935,99 +16032,6 @@
       "updated_at": "2026-09-22 03:56:27",
       "is_active": 1,
       "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 599,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469160233031680",
-      "source_hash": "d45d803a25cbb800aa3ba542f816755a3444cc93bcf1d1803089c9232457a484",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "第三勘探队干部人事档案管理员公开选调公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据《第三勘探队人员调配工作办法》要求，拟选调1名职工到机关政治工作部担任干部人事档案管理员，现公告如下：\n一、选调岗位\n干部人事档案管理员。\n二、选调方式\n结构化面试。\n三、范围条件\n选调范围：队在编在岗职工。\n资格条件：\n1、中共党员，政治素质过硬，近三年年度考核均为合格以上；\n2、本科及以上学历，年龄不超过40周岁；\n3、公道正派，严守保密纪律，理论基础扎实，文字综合功底突出，可独立承担各类综合文稿撰写工作；\n4、严格遵守干部回避相关规定，身体健康，能够适应急难任务与加班值守，具备较强调研能力和逻辑分析能力；\n5、熟悉党建业务，有党建工作经历（含基层党支部委员任职经历）者优先。\n四、工作程序\n选调工作按照报名和资格审查、面试、研究决定和公示调动等程序进行。\n1、报名和资格审查。报名从2026年9月18日开始至2026年9月21日截止，逾期不接受报名，报名采取个人自愿报名的方式进行（报名表到劳动人事部领取）。\n请符合报名条件的人员将身份证复印件、报名表等有关材料及时递交到劳动人事部。\n2、结构化面试。选调人员现场面试,从高分到低分，面试成绩排名第一名的列为选调对象。面试时间另行通知",
-      "apply_start": "2026-09-18",
-      "apply_end": "2026-09-21",
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": "2026-09-18",
-        "apply_end": "2026-09-21",
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-22 03:56:26",
-      "updated_at": "2026-09-22 03:56:26",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 598,
-      "source_url": "https://m.fenbi.com/page/exams-collection-detail/191",
-      "source_hash": "53e25372c966c60e22e800690811f8a56f0c4dbfe4e454143c97254e9c13dc0c",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "26年国企考试合集共招763487人148800职位收录20503考试",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": null,
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-22 03:56:25",
-      "updated_at": "2026-09-22 03:56:25",
-      "is_active": 1,
-      "attachment_urls": [],
-      "position_count": 0,
-      "positions": []
-    },
-    {
-      "id": 597,
-      "source_url": "https://m.fenbi.com/page/exam-information-detail/469234264857600",
-      "source_hash": "6ffcd5ba5b7186327c6f6556d7907bae7a383af6c2ad9214daf764463a0b8f5f",
-      "province": "全国",
-      "exam_type": "省考",
-      "title": "关于2026年西和县县直（所属）事业单位公开选调工作人员的公告",
-      "publish_dept": null,
-      "publish_date": null,
-      "content_summary": "根据《中共西和县委办公室西和县人民政府办公室关于印发<西和县机关事业单位公开选调工作人员实施办法（试行）>的通知》（西办发〔2022〕75号）精神，结合工作实际需要，决定在全县范围内为部分县直（所属）事业单位公开选调工作人员，现将有关事宜通知如下：\n一、公开选调的计划、范围和条件\n(一)选调计划\n本次公开选调涉及9个县直（所属）事业单位，共设置13个职位，计划选调13人(详见附件1)。\n（二）报名范围\n全县各乡镇、县直派驻乡镇在册的正式事业干部（不含担任事管八级及以上领导职务人员、教师、医护人员、驻西单位工作人员）。\n（三）报考资格条件\n（1）政治立场坚定、政治素质过硬，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”；\n（2）具有良好的业务素质，品行端正，实绩突出，群众公认，有较强的文字功底，吃苦精神和组织纪律观念强；\n（3）具有正常履行职责的身体条件和心理素质；\n（4）具备岗位所需的年龄、学历、政治面貌、专业或者技能条件；\n（5）参加工作时间5年及以上，近三年年度考核结果为称职(合格)及以上等次；\n（6）参加工作时间、年龄等计算截止时间为202",
-      "apply_start": null,
-      "apply_end": null,
-      "written_exam": null,
-      "interview_start": null,
-      "recruit_count": null,
-      "raw_fields": {
-        "apply_start": null,
-        "apply_end": null,
-        "written_exam": null,
-        "recruit_count": null,
-        "interview_start": null
-      },
-      "tags": [],
-      "first_seen_at": "2026-09-21 21:53:16",
-      "updated_at": "2026-09-21 21:53:16",
-      "is_active": 1,
-      "attachment_urls": [
-        "https://hera.fbstatic.cn/469234278667265.doc",
-        "https://hera.fbstatic.cn/469234279976960.xls"
-      ],
       "position_count": 0,
       "positions": []
     }
